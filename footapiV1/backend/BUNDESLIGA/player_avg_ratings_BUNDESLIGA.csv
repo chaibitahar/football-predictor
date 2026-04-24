@@ -1,0 +1,1025 @@
+player_id,player_name,team_name,position,avg_rating,matches_played
+702,Oliver Baumann,1899 Hoffenheim,G,6.998,160
+972,Jonathan Tah,Bayer Leverkusen,D,7.005,156
+963,Lukáš Hrádecký,Bayer Leverkusen,G,6.928,156
+1800,Kevin Trapp,Eintracht Frankfurt,G,6.859,156
+25290,Jeffrey Gouweleeuw,FC Augsburg,D,6.912,155
+25408,Maximilian Arnold,VfL Wolfsburg,M,7.253,154
+25906,Robin Zentner,FSV Mainz 05,G,6.952,151
+2803,Nico Elvedi,Borussia Monchengladbach,D,6.992,144
+26255,Lucas Höler,SC Freiburg,F,6.982,141
+26240,Philipp Lienhart,SC Freiburg,D,6.948,141
+41150,Edmond Tapsoba,Bayer Leverkusen,D,7.014,139
+26250,Nicolas Höfler,SC Freiburg,M,6.926,137
+1148,Willi Orbán,RB Leipzig,D,7.181,136
+502,Joshua Kimmich,Bayern Munich,M,7.75,133
+1155,Kevin Kampl,RB Leipzig,M,6.837,131
+984,Julian Brandt,Borussia Dortmund,M,7.09,130
+25368,Waldemar Anton,VfB Stuttgart,D,6.918,127
+1809,Tuta,Eintracht Frankfurt,D,6.875,127
+2917,Maximilian Eggestein,SC Freiburg,M,6.854,127
+1153,Amadou Haidara,RB Leipzig,M,6.89,126
+25400,Yannick Gerhardt,VfL Wolfsburg,M,6.763,125
+511,Leon Goretzka,Bayern Munich,M,7.212,124
+25403,Robin Knoche,Union Berlin,D,6.922,122
+26248,Vincenzo Grifo,SC Freiburg,M,7.228,122
+181812,Jamal Musiala,Bayern Munich,M,7.179,122
+25638,Florian Neuhaus,Borussia Monchengladbach,M,6.901,120
+794,Patrik Schick,Bayer Leverkusen,F,7.063,119
+25918,Leandro Barreiro,FSV Mainz 05,M,6.911,119
+2918,Koen Casteels,VfL Wolfsburg,G,6.963,119
+25928,Karim Onisiwo,FSV Mainz 05,F,6.853,118
+497,Manuel Neuer,Bayern Munich,G,6.955,118
+1167,Yussuf Poulsen,RB Leipzig,F,6.795,116
+25300,Rani Khedira,Union Berlin,M,6.741,116
+24963,Atakan Karazor,VfB Stuttgart,M,7.03,115
+1139,Péter Gulácsi,RB Leipzig,G,6.972,115
+25282,Gregor Kobel,Borussia Dortmund,G,6.997,115
+25074,Anthony Losilla,VfL Bochum,M,6.817,114
+25314,Marco Friedl,Werder Bremen,D,6.916,112
+20995,Maxence Lacroix,VfL Wolfsburg,D,6.984,110
+501,Mats Hummels,Borussia Dortmund,D,7.181,109
+1144,Lukas Klostermann,RB Leipzig,D,6.885,108
+509,Alphonso Davies,Bayern Munich,D,7.02,108
+26239,Lukas Kübler,SC Freiburg,D,6.874,108
+25907,Stefan Bell,FSV Mainz 05,D,6.838,107
+24803,Florian Kainz,1. FC Köln,M,7.092,105
+25366,Kevin Akpoguma,1899 Hoffenheim,D,6.817,104
+25355,Arne Maier,FC Augsburg,M,6.825,102
+1149,Dayot Upamecano,Bayern Munich,D,7.07,102
+716,Leonardo Bittencourt,Werder Bremen,M,6.791,101
+8500,Wataru Endo,VfB Stuttgart,M,6.995,101
+24798,Chris Führich,VfB Stuttgart,M,7.041,100
+50852,Joseph Scally,Borussia Monchengladbach,D,6.651,99
+6002,Exequiel Palacios,Bayer Leverkusen,M,7.168,99
+26236,Christian Günter,SC Freiburg,D,6.815,99
+25464,Marvin Ducksch,Werder Bremen,F,7.293,99
+644,Leroy Sané,Bayern Munich,M,7.231,98
+25058,Manuel Riemann,VfL Bochum,G,7.005,98
+25389,Ihlas Bebou,1899 Hoffenheim,F,6.887,98
+48471,Ruben Vargas,FC Augsburg,M,6.695,97
+1302,Jonas Wind,VfL Wolfsburg,F,7.129,97
+1798,Frederik Rønnow,Union Berlin,G,7.119,97
+25646,Alassane Pléa,Borussia Monchengladbach,F,7.027,96
+522,Thomas Müller,Bayern Munich,M,7.411,96
+3001,Robert Gumny,FC Augsburg,D,6.535,96
+24903,Robert Andrich,Bayer Leverkusen,M,7.016,95
+25917,Ridle Baku,VfL Wolfsburg,M,6.84,94
+25406,Felix Uduokhai,FC Augsburg,D,6.84,94
+24794,Benno Schmitz,1. FC Köln,D,6.702,93
+26287,Philipp Hofmann,VfL Bochum,F,7.007,92
+713,Kevin Vogt,1899 Hoffenheim,D,6.766,92
+726,Andrej Kramarić,1899 Hoffenheim,F,7.272,92
+129718,Jude Bellingham,Borussia Dortmund,M,7.109,92
+24837,Rafał Gikiewicz,FC Augsburg,G,6.954,91
+957,Djibril Sow,Eintracht Frankfurt,M,6.874,91
+24848,Christopher Trimmel,Union Berlin,M,7.103,90
+2821,Miloš Veljković,Werder Bremen,D,6.788,89
+2915,Matthias Ginter,SC Freiburg,D,7.016,89
+15592,Jens Stage,Werder Bremen,M,6.898,89
+376,Diogo Leite,Union Berlin,D,6.944,89
+15871,Marvin Schwäbe,1. FC Köln,G,6.848,89
+664,Lucas Tousart,Hertha Berlin,M,6.784,88
+21587,Ellyes Skhiri,1. FC Köln,M,7.15,88
+127817,Piero Hincapié,Bayer Leverkusen,D,7.03,87
+973,Mitchell Weiser,Werder Bremen,M,7.077,87
+19,Julian Weigl,Borussia Monchengladbach,M,7.006,87
+7562,Romano Schmid,Werder Bremen,M,6.883,86
+32893,Hiroki Ito,VfB Stuttgart,D,6.958,85
+26235,Manuel Gulde,SC Freiburg,D,6.761,85
+864,Emre Can,Borussia Dortmund,M,7.011,85
+25,Marco Reus,Borussia Dortmund,M,7.044,84
+25926,Jonathan Burkardt,FSV Mainz 05,F,6.981,83
+37117,Danilho Doekhi,Union Berlin,D,6.983,83
+979,Dominik Kohr,FSV Mainz 05,M,6.784,83
+25637,Christoph Kramer,Borussia Monchengladbach,M,6.654,83
+129682,Amine Adli,Bayer Leverkusen,F,6.892,83
+26243,Nico Schlotterbeck,Borussia Dortmund,D,7.229,83
+1445,Konstantinos Mavropanos,VfB Stuttgart,D,7.117,82
+1408,Sebastiaan Bornauw,VfL Wolfsburg,D,6.788,82
+1725,Dejan Ljubičić,1. FC Köln,M,6.768,82
+717,Kerem Demirbay,Bayer Leverkusen,M,7.076,82
+508,Kingsley Coman,Bayern Munich,M,7.28,82
+22250,Mohamed Simakan,RB Leipzig,D,6.972,81
+15901,Mads Pedersen,FC Augsburg,D,6.628,81
+2598,Ritsu Doan,SC Freiburg,M,6.981,81
+90641,Timo Hübers,1. FC Köln,D,7.01,80
+25297,Michael Gregoritsch,SC Freiburg,F,6.926,80
+161921,Giovanni Reyna,Borussia Dortmund,M,6.781,80
+26249,Janik Haberer,Union Berlin,M,6.72,79
+718,Dennis Geiger,1899 Hoffenheim,M,6.835,78
+2725,Benjamin Pavard,Bayern Munich,D,7.182,77
+1082,Stefan Lainer,Borussia Monchengladbach,D,6.621,77
+37938,Sheraldo Becker,Union Berlin,F,7.142,76
+25413,Elvis Rexhbeçaj,FC Augsburg,M,6.728,76
+98,Benjamin Henrichs,RB Leipzig,D,6.903,76
+683,Ivan Ordets,VfL Bochum,D,6.896,76
+152654,Jeremie Frimpong,Bayer Leverkusen,M,7.095,75
+1822,Sebastian Rode,Eintracht Frankfurt,M,6.781,75
+181908,Jan Thielmann,1. FC Köln,M,6.66,75
+162887,Enzo Millot,VfB Stuttgart,M,6.889,75
+26244,Pascal Stenzel,VfB Stuttgart,D,6.815,74
+26258,Nils Petersen,SC Freiburg,F,6.635,74
+2802,Yann Sommer,Borussia Monchengladbach,G,6.9,74
+25310,Jiří Pavlenka,Werder Bremen,G,6.832,74
+30484,Mattias Svanberg,VfL Wolfsburg,M,6.855,73
+25192,Kevin Behrens,Union Berlin,F,6.9,73
+510,Serge Gnabry,Bayern Munich,M,7.379,71
+1323,Dani Olmo,RB Leipzig,M,6.977,71
+2063,André Silva,RB Leipzig,F,6.72,71
+161919,Youssoufa Moukoko,Borussia Dortmund,F,6.708,71
+25299,Fredrik Jensen,FC Augsburg,M,6.661,71
+24899,Patrick Mainka,1. FC Heidenheim,D,7.077,70
+38114,Ko Itakura,Borussia Monchengladbach,D,6.97,70
+26232,Mark Flekken,SC Freiburg,G,6.975,69
+24893,Kevin Müller,1. FC Heidenheim,G,7.038,69
+48119,Odilon Kossounou,Bayer Leverkusen,D,6.838,69
+2194,Ramy Bensebaini,Borussia Monchengladbach,D,6.99,69
+410,Daniel Caligiuri,FC Augsburg,M,6.933,69
+203224,Florian Wirtz,Bayer Leverkusen,M,7.143,68
+2916,Niklas Stark,Werder Bremen,D,6.869,68
+30785,András Schäfer,Union Berlin,M,6.762,68
+24839,Marvin Friedrich,Borussia Monchengladbach,D,6.751,68
+1109,Cristian Gamboa,VfL Bochum,D,6.681,68
+24815,Christopher Antwi-Adjei,VfL Bochum,F,6.776,67
+709,Pavel Kadeřábek,1899 Hoffenheim,M,6.863,67
+1097,Munas Dabbur,1899 Hoffenheim,F,6.704,67
+25004,Stefan Ortega,Arminia Bielefeld,G,7.037,67
+86,Loïs Openda,RB Leipzig,F,7.21,67
+22244,Anthony Caci,FSV Mainz 05,M,7.031,67
+25915,Phillipp Mwene,FSV Mainz 05,M,6.849,67
+26171,Phillip Tietz,FC Augsburg,F,6.896,67
+61411,Erhan Mašović,VfL Bochum,D,6.799,67
+26257,Florian Niederlechner,FC Augsburg,F,6.777,66
+1464,Granit Xhaka,Bayer Leverkusen,M,7.455,66
+21509,Marcus Thuram,Borussia Monchengladbach,F,6.894,66
+10375,Iago,FC Augsburg,D,6.852,66
+275,Eric Maxim Choupo-Moting,Bayern Munich,F,6.856,66
+26252,Roland Sallai,SC Freiburg,M,6.898,65
+506,Niklas Süle,Borussia Dortmund,D,7.006,65
+25461,Kevin Stöger,VfL Bochum,M,7.374,65
+115589,Benjamin Šeško,RB Leipzig,F,6.986,64
+25913,Alexander Hack,FSV Mainz 05,D,6.889,64
+191233,Kiliann Sildillia,SC Freiburg,D,6.67,64
+25639,Lars Stindl,Borussia Monchengladbach,M,6.964,64
+714,Nadiem Amiri,Bayer Leverkusen,M,6.798,64
+399,Alexander Nübel,VfB Stuttgart,G,6.973,64
+1152,Emil Forsberg,RB Leipzig,F,6.927,64
+416,Sebastian Rudy,1899 Hoffenheim,M,6.731,64
+38798,Senne Lynen,Werder Bremen,M,6.841,63
+184,Harry Kane,Bayern Munich,F,7.737,63
+26227,Moritz Broschinski,VfL Bochum,F,6.559,63
+25397,John Brooks,VfL Wolfsburg,D,6.956,63
+7288,Michael Zetterer,Werder Bremen,G,7.159,63
+521,Robert Lewandowski,Bayern Munich,F,7.644,63
+24904,Niklas Dorsch,FC Augsburg,M,6.822,63
+25635,Jonas Hofmann,Borussia Monchengladbach,M,7.374,62
+25916,Moussa Niakhaté,FSV Mainz 05,D,6.853,62
+26238,Robin Koch,Eintracht Frankfurt,D,6.987,61
+249,Donyell Malen,Borussia Dortmund,F,7.116,61
+127619,Jan Schöppner,1. FC Heidenheim,M,6.844,61
+22148,Nathan N'Goumou,Borussia Monchengladbach,M,6.67,61
+6011,Rafael Santos Borré,Eintracht Frankfurt,F,6.795,61
+24801,Jonas Hector,1. FC Köln,D,7.077,61
+335094,Hugo Larsson,Eintracht Frankfurt,M,6.861,61
+563,Alejandro Grimaldo,Bayer Leverkusen,M,7.555,60
+163069,Luca Netz,Borussia Monchengladbach,D,6.633,60
+137210,Angelo Stiller,VfB Stuttgart,M,7.375,60
+163022,Patrick Osterhage,VfL Bochum,M,6.653,60
+178768,Noah Atubolu,SC Freiburg,G,7.077,60
+8,Raphaël Guerreiro,Borussia Dortmund,D,7.183,60
+512,Woo-Yeong Jeong,SC Freiburg,M,6.651,59
+203007,Rocco Reitz,Borussia Monchengladbach,M,7.049,59
+129033,Joško Gvardiol,RB Leipzig,D,7.039,59
+25375,Takuma Asano,VfL Bochum,F,6.768,59
+1821,Filip Kostić,Eintracht Frankfurt,M,7.271,58
+24807,Salih Özcan,Borussia Dortmund,M,6.705,58
+25007,Cedric Brunner,Arminia Bielefeld,D,6.881,58
+418,Suat Serdar,Hertha Berlin,M,6.7,58
+162480,Eric Martel,1. FC Köln,M,6.878,58
+26300,Ozan Kabak,1899 Hoffenheim,D,6.941,58
+2577,Carlos Gruezo,FC Augsburg,M,6.617,58
+19461,Lukas Nmecha,VfL Wolfsburg,F,6.778,58
+25025,Fabian Klos,Arminia Bielefeld,F,6.879,58
+25284,Andreas Luthe,Union Berlin,G,6.753,58
+127413,Aster Vranckx,VfL Wolfsburg,M,6.66,58
+25344,Marvin Plattenhardt,Hertha Berlin,D,6.877,57
+24845,Julian Ryerson,Borussia Dortmund,D,6.816,57
+38112,Julian Chabot,1. FC Köln,D,7.072,57
+90590,Georginio Rutter,1899 Hoffenheim,F,6.802,57
+974,Charles Aránguiz,Bayer Leverkusen,M,6.861,57
+269,Christopher Nkunku,RB Leipzig,F,7.507,57
+22147,Kouadio Koné,Borussia Monchengladbach,M,6.896,57
+25349,Ondrej Duda,1. FC Köln,M,6.749,57
+25011,Amos Pieper,Werder Bremen,D,6.863,57
+48378,Silvan Widmer,FSV Mainz 05,M,6.921,57
+46930,Ermedin Demirović,SC Freiburg,F,6.749,57
+40560,Jakub Kamiński,VfL Wolfsburg,M,6.619,57
+1805,Martin Hinteregger,Eintracht Frankfurt,D,6.902,56
+1143,Marcel Halstenberg,RB Leipzig,D,6.871,56
+25380,Linton Maina,1. FC Köln,M,6.702,56
+48065,Joakim Nilsson,Arminia Bielefeld,D,6.941,56
+715,Christoph Baumgartner,1899 Hoffenheim,M,6.836,56
+25158,David Raum,RB Leipzig,D,7.22,56
+15874,Anthony Jung,Werder Bremen,D,6.858,55
+711,Stefan Posch,1899 Hoffenheim,D,6.667,55
+162946,Benedict Hollerbach,Union Berlin,F,6.72,55
+25343,Peter Pekarík,Hertha Berlin,D,6.694,54
+33,Lucas Hernández,Bayern Munich,D,7.03,54
+25203,Benedikt Gimber,1. FC Heidenheim,D,6.774,54
+421,Breel Embolo,Borussia Monchengladbach,F,6.896,54
+1095,Xaver Schlager,RB Leipzig,M,6.981,54
+108474,Luca Kilian,1. FC Köln,D,6.628,54
+178106,Marvin Pieringer,1. FC Heidenheim,F,6.981,54
+25016,Manuel Prietl,Arminia Bielefeld,M,6.709,54
+26343,Steffen Tigges,1. FC Köln,F,6.798,54
+18964,Bernardo,VfL Bochum,D,7.054,54
+1819,Makoto Hasebe,Eintracht Frankfurt,D,6.802,53
+177665,Anton Stach,FSV Mainz 05,M,7.004,53
+5,Manuel Akanji,Borussia Dortmund,D,7.017,53
+24854,Grischa Prömel,Union Berlin,M,6.864,53
+25925,Jean-Paul Boëtius,FSV Mainz 05,M,6.775,53
+25067,Danilo Soares,VfL Bochum,D,6.917,53
+277,Moussa Diaby,Bayer Leverkusen,F,7.094,53
+162761,Castello Lukeba,RB Leipzig,D,6.945,53
+1941,Marcus Ingvartsen,FSV Mainz 05,F,6.715,52
+90594,Junior Dina Ebimbe,Eintracht Frankfurt,M,6.804,52
+25644,Patrick Herrmann,Borussia Monchengladbach,F,6.706,52
+14,Mahmoud Dahoud,Borussia Dortmund,M,6.937,52
+2897,Min-jae Kim,Bayern Munich,D,7.171,52
+25342,Maximilian Mittelstädt,VfB Stuttgart,D,7.271,52
+532,Matthijs de Ligt,Bayern Munich,D,7.037,52
+8598,Taiwo Awoniyi,Union Berlin,F,6.802,52
+26303,Borna Sosa,VfB Stuttgart,M,7.09,52
+25919,Gerrit Holtmann,VfL Bochum,F,6.835,52
+21393,Serhou Guirassy,VfB Stuttgart,F,7.335,52
+161922,Ansgar Knauff,Eintracht Frankfurt,F,6.863,52
+25416,Wout Weghorst,VfL Wolfsburg,F,7.148,52
+25348,Vladimír Darida,Hertha Berlin,M,6.888,52
+270510,Mathys Tel,Bayern Munich,F,6.787,52
+1100,Erling Braut Haaland,Borussia Dortmund,F,7.625,52
+2601,Daichi Kamada,Eintracht Frankfurt,F,7.127,51
+24979,Jonas Föhrenbach,1. FC Heidenheim,D,6.692,51
+26234,Alexander Schwolow,Hertha Berlin,G,6.782,51
+25905,Florian Müller,VfB Stuttgart,G,6.678,51
+39279,Andreas Hanche-Olsen,FSV Mainz 05,D,6.773,51
+37122,Matúš Bero,VfL Bochum,M,6.857,51
+113581,Tanguy Coulibaly,VfB Stuttgart,M,6.602,51
+2219,Jordan Siebatcheu,Union Berlin,F,6.74,50
+1159,Marcel Sabitzer,Borussia Dortmund,M,6.964,50
+1103,Hannes Wolf,Borussia Monchengladbach,M,6.508,50
+7722,Saša Kalajdžić,VfB Stuttgart,F,7.116,50
+25208,Paulo Otávio,VfL Wolfsburg,D,7.018,50
+20617,Silas Katompa Mvumpa,VfB Stuttgart,F,6.647,49
+1157,Konrad Laimer,RB Leipzig,M,6.835,49
+270,Stanley N'Soki,1899 Hoffenheim,D,6.551,49
+1807,Evan Ndicka,Eintracht Frankfurt,D,6.918,49
+725,Robin Hack,Borussia Monchengladbach,M,6.896,49
+149557,Kevin Paredes,VfL Wolfsburg,M,6.827,49
+1096,Dominik Szoboszlai,RB Leipzig,M,7.237,49
+325975,Tom Bischof,1899 Hoffenheim,M,7.057,49
+24785,Timo Horn,1. FC Köln,G,6.698,49
+25144,Maximilian Bauer,FC Augsburg,D,6.58,49
+1150,Tyler Adams,RB Leipzig,M,6.792,49
+24882,Orel Mangala,VfB Stuttgart,M,6.733,48
+26319,Felix Agu,Werder Bremen,M,6.894,48
+177807,Justin Njinmah,Werder Bremen,F,6.873,48
+25502,Haktab Omar Traore,1. FC Heidenheim,D,6.696,48
+202838,Denis Huseinbašić,1. FC Köln,M,6.631,48
+2929,Thorgan Hazard,Borussia Dortmund,M,6.752,48
+16,Mario Götze,Eintracht Frankfurt,M,6.929,48
+162210,Arne Engels,FC Augsburg,M,6.808,48
+25391,Niclas Füllkrug,Werder Bremen,F,7.148,48
+280091,Tim Oermann,VfL Bochum,D,6.604,48
+26475,Deniz Undav,VfB Stuttgart,F,7.349,47
+25458,Dodi Lukebakio,Hertha Berlin,F,6.923,47
+2906,Jae-Sung Lee,FSV Mainz 05,M,6.853,47
+8959,Adrian Beck,1. FC Heidenheim,M,6.702,47
+37246,Janis Blaswich,RB Leipzig,G,6.874,47
+174565,Hugo Ekitiké,Eintracht Frankfurt,F,7.24,47
+24789,Rafael Czichos,1. FC Köln,D,6.877,47
+982,Lucas Alario,Bayer Leverkusen,F,6.88,46
+25293,Reece Oxford,FC Augsburg,D,6.95,46
+637,Felix Nmecha,VfL Wolfsburg,M,6.833,46
+25626,Moritz Nicolas,Borussia Monchengladbach,G,7.285,46
+14395,Kristijan Jakić,FC Augsburg,M,6.9,45
+1930,Joakim Mæhle,VfL Wolfsburg,D,6.92,45
+178093,Yannik Keitel,SC Freiburg,M,6.611,45
+25499,Fabian Kunze,Arminia Bielefeld,M,6.596,45
+26301,Marc-Oliver Kempf,Hertha Berlin,D,6.884,45
+719,Florian Grillitsch,1899 Hoffenheim,M,7.027,45
+1298,Robert Skov,1899 Hoffenheim,M,7.007,44
+126642,Patrick Wimmer,VfL Wolfsburg,M,6.918,44
+81573,Omar Marmoush,Eintracht Frankfurt,F,7.573,44
+1094,Diadie Samassekou,1899 Hoffenheim,M,6.864,44
+1108,Dedryck Boyata,Hertha Berlin,D,6.867,43
+7328,Nicolas Seiwald,RB Leipzig,M,6.833,43
+2862,Sebastian Andersson,1. FC Köln,F,6.749,43
+24968,Masaya Okugawa,Arminia Bielefeld,M,6.744,43
+80434,Tomáš Čvančara,Borussia Monchengladbach,F,6.567,43
+24932,Finn Ole Becker,1899 Hoffenheim,M,6.619,43
+24868,Josha Vagnoman,VfB Stuttgart,D,6.664,42
+177618,Kilian Fischer,VfL Wolfsburg,D,6.679,42
+20784,Franck Honorat,Borussia Monchengladbach,M,7.326,42
+15884,Jesper Lindstrøm,Eintracht Frankfurt,F,6.902,42
+24970,Kingsley Schindler,1. FC Köln,M,6.612,42
+26305,Santiago Ascacibar,Hertha Berlin,M,6.883,42
+265363,Tiago Tomás,VfB Stuttgart,F,6.752,42
+264,Thomas Meunier,Borussia Dortmund,D,6.898,42
+946,Kevin Mbabu,VfL Wolfsburg,D,6.829,42
+1812,Danny da Costa,FSV Mainz 05,D,6.717,42
+162016,Xavi Simons,RB Leipzig,M,7.707,42
+25410,Josuha Guilavogui,VfL Wolfsburg,M,6.821,42
+26,Marius Wolf,Borussia Dortmund,M,6.676,41
+227,Angeliño,RB Leipzig,M,7.266,41
+22264,Ludovic Ajorque,FSV Mainz 05,F,6.793,41
+39071,Victor Okoh Boniface,Bayer Leverkusen,F,7.176,41
+7334,Karim Adeyemi,Borussia Dortmund,F,6.788,41
+66019,Adam Hložek,Bayer Leverkusen,F,6.827,41
+22,Jacob Bruun Larsen,1899 Hoffenheim,F,6.698,41
+202854,Merlin Röhl,SC Freiburg,M,6.478,40
+30405,Edimilson Fernandes,FSV Mainz 05,D,6.84,40
+25452,Niko Giesselmann,Union Berlin,M,6.96,40
+37148,Jeremiah St. Juste,FSV Mainz 05,D,6.942,40
+328033,Aleksandar Pavlović,Bayern Munich,M,7.103,40
+182434,Dion Drena Beljo,FC Augsburg,F,6.703,40
+25298,André Hahn,FC Augsburg,M,6.728,40
+24993,Sargis Adamyan,1. FC Köln,F,6.628,39
+25026,Roberto Massimo,VfB Stuttgart,M,6.538,39
+24811,Anthony Modeste,1. FC Köln,F,7.074,39
+26242,Keven Schlotterbeck,VfL Bochum,D,7.01,39
+25288,Raphael Framberger,FC Augsburg,D,6.631,39
+1124,Oliver Burke,Werder Bremen,F,6.79,39
+1651,Krzysztof Piątek,Hertha Berlin,F,6.695,39
+125171,Josip Stanišić,Bayern Munich,D,6.9,39
+25379,Genki Haraguchi,Union Berlin,M,6.782,38
+20,Axel Witsel,Borussia Dortmund,M,6.916,38
+13,Dan-Axel Zagadou,VfB Stuttgart,D,6.966,38
+15848,Jacob Laursen,Arminia Bielefeld,D,6.708,38
+25362,Davie Selke,Hertha Berlin,F,6.678,37
+25903,Finn Dahmen,FC Augsburg,G,7.108,37
+25404,Jérôme Roussillon,VfL Wolfsburg,D,6.724,37
+152849,Micky van de Ven,VfL Wolfsburg,D,6.881,37
+129681,Anthony Rouault,VfB Stuttgart,D,6.827,37
+88033,Christian Groß,Werder Bremen,M,6.708,36
+536,Daley Sinkgraven,Bayer Leverkusen,D,6.733,36
+128533,Jamie Leweling,VfB Stuttgart,M,6.903,36
+25183,Philipp Förster,VfL Bochum,M,6.8,36
+545,Noussair Mazraoui,Bayern Munich,D,6.956,36
+191160,Jordy Makengo,SC Freiburg,D,6.583,36
+279907,Umut Tohumcu,1899 Hoffenheim,M,6.633,36
+43246,Aissa Laïdouni,Union Berlin,M,6.781,36
+121,Stevan Jovetić,Hertha Berlin,F,6.928,36
+175,Eric Dier,Bayern Munich,D,7.086,36
+25455,Aymen Barkok,FSV Mainz 05,M,6.6,35
+1803,Timothy Chandler,Eintracht Frankfurt,M,6.603,35
+24842,Lennard Maloney,1. FC Heidenheim,M,6.643,35
+2810,Denis Zakaria,Borussia Monchengladbach,M,6.806,35
+2809,Renato Steffen,VfL Wolfsburg,M,6.906,35
+276670,Farès Chaïbi,Eintracht Frankfurt,M,6.931,35
+25294,Konstantinos Stafylidis,VfL Bochum,D,6.817,35
+15843,Oliver Christensen,Hertha Berlin,G,6.643,35
+2801,Jonas Omlin,Borussia Monchengladbach,G,7.006,34
+199934,Márton Dárdai,Hertha Berlin,D,6.662,34
+24897,Marnon Busch,1. FC Heidenheim,D,6.726,34
+33889,Kaishu Sano,FSV Mainz 05,M,7.003,34
+530,Mitchel Bakker,Bayer Leverkusen,D,6.579,34
+158644,Maximilian Beier,1899 Hoffenheim,F,7.091,34
+24791,Jannes Horn,1. FC Köln,D,6.641,34
+19617,Michael Olise,Bayern Munich,M,7.944,34
+25303,Jonathan Schmid,SC Freiburg,M,6.841,34
+396,Ralf Fährmann,FC Schalke 04,G,6.997,34
+24826,Sven Michel,Union Berlin,F,6.739,33
+9026,Nikola Vasilj,FC St. Pauli,G,7.145,33
+1321,Lovro Majer,VfL Wolfsburg,M,6.945,33
+202526,Eren Dinkçi,1. FC Heidenheim,M,6.891,33
+26297,Timo Baumgartl,Union Berlin,D,6.882,33
+36922,Sepp van den Berg,FSV Mainz 05,D,7.142,33
+24961,Hauke Wahl,FC St. Pauli,D,6.936,33
+231029,Nathan Tella,Bayer Leverkusen,M,6.773,33
+24861,Sebastian Polter,VfL Bochum,F,6.873,33
+1826,Sébastien Haller,Borussia Dortmund,F,6.921,33
+16367,Willian Pacho,Eintracht Frankfurt,D,6.948,33
+1146,Nordi Mukiele,RB Leipzig,D,6.842,33
+178769,Philipp Treu,FC St. Pauli,M,6.912,33
+158054,Nick Woltemade,Werder Bremen,F,6.781,32
+21104,Randal Kolo Muani,Eintracht Frankfurt,F,7.153,32
+25268,Lukas Daschner,VfL Bochum,M,6.538,32
+26256,Tim Kleindienst,1. FC Heidenheim,F,7.062,32
+1156,Tom Krauß,FC Schalke 04,M,6.806,32
+22260,Ibrahima Sissoko,VfL Bochum,M,6.875,32
+25307,Marco Richter,Hertha Berlin,M,6.734,32
+24812,Simon Terodde,FC Schalke 04,F,6.719,32
+106851,Shuto Machino,Holstein Kiel,F,7.078,32
+8579,Nathan De Medina,Arminia Bielefeld,D,6.434,32
+36916,Kingsley Ehizibue,1. FC Köln,D,6.741,32
+38123,Ajdin Hrustić,Eintracht Frankfurt,M,6.703,32
+260898,Nicolai Remberg,Holstein Kiel,M,6.778,32
+39073,Jens Petter Hauge,Eintracht Frankfurt,F,6.628,32
+2762,Josip Brekalo,VfL Wolfsburg,M,6.884,31
+342177,Nelson Weiper,FSV Mainz 05,F,6.619,31
+25169,Marcel Schuhen,SV Darmstadt 98,G,7.103,31
+129142,Ilia Gruev,Werder Bremen,M,6.694,31
+25030,Andreas Voglsammer,Union Berlin,F,6.771,31
+25313,Jan-Niklas Beste,1. FC Heidenheim,M,7.387,31
+1827,Branimir Hrgota,SpVgg Greuther Furth,F,6.861,31
+204043,Arthur Theate,Eintracht Frankfurt,D,7.094,31
+519,Corentin Tolisso,Bayern Munich,M,6.845,31
+15799,Frank Onyeka,FC Augsburg,M,6.939,31
+126949,Chris Richards,1899 Hoffenheim,D,6.89,30
+25329,Max Kruse,Union Berlin,F,7.243,30
+39315,Magnus Knudsen,Holstein Kiel,M,6.593,30
+8651,Samuel Essende,FC Augsburg,F,6.633,30
+202844,Noah Weißhaupt,SC Freiburg,M,6.723,30
+138859,Christoph Klarer,SV Darmstadt 98,D,6.64,30
+21153,Baptiste Santamaria,SC Freiburg,M,6.783,30
+163039,Chrislain Matsima,FC Augsburg,D,7.113,30
+129072,Yorbe Vertessen,Union Berlin,F,6.767,30
+177815,Tim Siersleben,1. FC Heidenheim,D,6.757,30
+162409,Konstantinos Koulierakis,VfL Wolfsburg,D,6.913,30
+25640,Tobias Strobl,FC Augsburg,M,6.65,30
+17756,Oladapo Afolayan,FC St. Pauli,F,6.793,30
+25242,Marius Bülter,1899 Hoffenheim,F,6.817,29
+1166,Timo Werner,RB Leipzig,F,6.81,29
+25332,Josh Sargent,Werder Bremen,F,6.983,29
+2749,Jackson Irvine,FC St. Pauli,M,7.021,29
+25066,Maxim Leitsch,FSV Mainz 05,D,6.731,29
+499,Jérôme Boateng,Bayern Munich,D,6.948,29
+26525,Finn Porath,Holstein Kiel,M,6.807,29
+417,Alessandro Schöpf,Arminia Bielefeld,M,6.866,29
+1234,Alex Král,FC Schalke 04,M,6.548,29
+18944,Maya Yoshida,FC Schalke 04,D,6.834,29
+125720,Sirlord Conteh,1. FC Heidenheim,F,6.672,29
+15573,Kamil Grabara,VfL Wolfsburg,G,7.028,29
+286894,Jamie Bynoe-Gittens,Borussia Dortmund,F,6.786,28
+2360,Dimitrios Giannoulis,FC Augsburg,M,7.032,28
+18,Jadon Sancho,Borussia Dortmund,M,7.439,28
+8492,Alexander Sørloth,RB Leipzig,F,6.911,28
+729,Ádám Szalai,FSV Mainz 05,F,6.539,28
+24909,Kevin Sessa,1. FC Heidenheim,M,6.721,28
+1291,Denis Vavro,VfL Wolfsburg,D,7.164,28
+724,Ishak Belfodil,Hertha Berlin,F,6.754,28
+162771,Jessic Ngankam,Hertha Berlin,F,6.643,28
+25151,Maximilian Wittek,VfL Bochum,M,6.993,28
+327646,Lukas Ullrich,Borussia Monchengladbach,D,6.521,28
+340154,Arthur Vermeeren,RB Leipzig,M,6.636,28
+25161,Paul Seguin,SpVgg Greuther Furth,M,6.615,27
+156490,Niels Nkounkou,Eintracht Frankfurt,D,6.667,27
+18760,Jonjoe Kenny,Hertha Berlin,D,6.693,27
+8451,Aurélio Buta,Eintracht Frankfurt,M,6.83,27
+14330,Josip Juranović,Union Berlin,M,7.019,27
+18970,Pascal Groß,Borussia Dortmund,M,7.241,27
+25914,Aarón Martin Caricol,FSV Mainz 05,M,7.0,27
+25617,Timothy Tillman,SpVgg Greuther Furth,M,6.73,27
+200139,Mohamed El Amine Amoura,VfL Wolfsburg,F,7.185,27
+202736,Paul Nebel,FSV Mainz 05,F,7.244,27
+25029,Sven Schipplock,Arminia Bielefeld,F,6.667,27
+7691,Mergim Berisha,FC Augsburg,F,6.911,27
+25323,Kevin Möhwald,Werder Bremen,M,6.763,27
+70514,Armin Gigović,Holstein Kiel,M,6.626,27
+25013,Max Christiansen,SpVgg Greuther Furth,M,6.83,27
+48574,Cedric Zesiger,VfL Wolfsburg,D,6.67,27
+425,Cedric Teuchert,Union Berlin,F,6.581,27
+24910,Tim Skarke,Union Berlin,M,6.5,27
+202514,Phil Harres,Holstein Kiel,F,6.831,26
+721,Nico Schulz,Borussia Dortmund,D,6.615,26
+12,Ömer Toprak,Werder Bremen,D,6.804,26
+2797,Alfreð Finnbogason,FC Augsburg,F,6.577,26
+47516,Aleix García,Bayer Leverkusen,M,7.138,26
+25614,Eduard Löwen,VfL Bochum,M,6.827,26
+24809,Louis Schaub,1. FC Köln,M,6.677,26
+152418,Naouirou Ahamada,VfB Stuttgart,M,6.5,26
+125173,Chukwubuike Adamu,SC Freiburg,F,6.654,26
+24797,Dominick Drexler,FC Schalke 04,M,6.75,26
+976,Karim Bellarabi,Bayer Leverkusen,F,6.696,26
+135513,Oscar Vilhelmsson,SV Darmstadt 98,F,6.704,26
+304686,Arthur Chaves,1899 Hoffenheim,D,6.765,26
+25084,Simon Zoller,VfL Bochum,F,6.723,26
+24969,Philipp Sander,Borussia Monchengladbach,M,6.773,26
+272242,Matej Maglica,SV Darmstadt 98,D,6.515,26
+288206,Leopold Querfeld,Union Berlin,D,6.892,26
+135883,Ramon Hendriks,VfB Stuttgart,D,6.716,25
+1154,Stefan Ilsanker,Eintracht Frankfurt,M,6.688,25
+989,Kevin Volland,Union Berlin,F,6.712,25
+26260,Luca Waldschmidt,VfL Wolfsburg,F,6.56,25
+24876,Lewis Holtby,Holstein Kiel,M,6.64,25
+24841,Christopher Lenz,Eintracht Frankfurt,D,6.8,25
+24793,Jorge Mere,1. FC Köln,D,6.644,25
+1221,Sardar Azmoun,Bayer Leverkusen,F,6.796,25
+983,Leon Bailey,Bayer Leverkusen,F,7.296,25
+27157,Manolis Saliakas,FC St. Pauli,M,7.02,25
+25326,Johannes Eggestein,FC St. Pauli,F,6.784,25
+48481,Leonidas Stergiou,VfB Stuttgart,D,6.828,25
+2048,Maximilian Wöber,Borussia Monchengladbach,D,7.024,25
+335,Amin Younes,Eintracht Frankfurt,F,6.94,25
+542,Ryan Gravenberch,Bayern Munich,M,6.628,25
+24952,Timon Weiner,Holstein Kiel,G,6.716,25
+26530,Stefan Schimmer,1. FC Heidenheim,F,6.528,25
+7073,Marco Grüll,Werder Bremen,F,6.8,25
+505,David Alaba,Bayern Munich,D,6.942,24
+268571,El Chadaille Bitshiabu,RB Leipzig,D,6.85,24
+36980,Morten Thorsby,Union Berlin,M,6.533,24
+426,Mark Uth,1. FC Köln,F,6.854,24
+25597,Fabian Bredlow,VfB Stuttgart,G,6.933,24
+20634,Alexis Claude-Maurice,FC Augsburg,F,7.175,24
+19068,Felix Passlack,VfL Bochum,M,6.792,24
+152,Kevin-Prince Boateng,Hertha Berlin,M,6.425,24
+7649,David Nemeth,FC St. Pauli,D,6.883,24
+1454,Mattéo Guendouzi,Hertha Berlin,M,6.842,24
+414,Omar Mascarell,FC Schalke 04,M,6.733,24
+25147,Paul Jäckel,Union Berlin,D,6.925,24
+232,Nick Viergever,SpVgg Greuther Furth,D,6.65,24
+280339,Armindo Sieb,FSV Mainz 05,F,6.617,24
+23643,Morgan Guilavogui,FC St. Pauli,F,7.004,24
+327895,Paul Wanner,1. FC Heidenheim,M,6.708,24
+178146,Carlo Boukhalfa,FC St. Pauli,M,6.704,24
+178077,Kevin Schade,SC Freiburg,F,6.67,23
+355167,Max Finkgrafe,1. FC Köln,D,6.874,23
+25079,Silvère Ganvoula,VfL Bochum,F,6.517,23
+37143,Lutsharel Geertruida,RB Leipzig,D,6.748,23
+283323,Leo Scienza,1. FC Heidenheim,M,7.13,23
+1818,Mijat Gaćinović,1899 Hoffenheim,M,6.639,23
+424,Steven Skrzybski,Holstein Kiel,F,6.996,23
+24973,Janni Serra,Arminia Bielefeld,F,6.639,23
+280055,Luca Kerber,1. FC Heidenheim,M,6.552,23
+24,Maximilian Philipp,VfL Wolfsburg,F,6.696,23
+369674,Jean-Mattéo Bahoya,Eintracht Frankfurt,F,6.791,23
+113591,Marco Meyerhofer,SpVgg Greuther Furth,D,6.835,23
+24887,Jann-Fiete Arp,Holstein Kiel,F,6.617,23
+178375,Henning Matriciani,FC Schalke 04,D,6.513,23
+26342,Luca Pfeiffer,SV Darmstadt 98,F,6.917,23
+25533,Niklas Schmidt,Werder Bremen,M,6.855,22
+53600,Filip Uremović,Hertha Berlin,D,6.573,22
+50739,Brenden Aaronson,Union Berlin,M,6.55,22
+1672,Danel Sinani,FC St. Pauli,F,6.982,22
+28382,Haris Tabaković,1899 Hoffenheim,F,6.732,22
+539,Dani de Wit,VfL Bochum,M,6.65,22
+90977,Timo Becker,Holstein Kiel,D,6.723,22
+30422,Robin Gosens,Union Berlin,M,7.341,22
+231032,Moritz Jenz,VfL Wolfsburg,D,6.777,22
+38120,Deyovaisio Zeefuik,Hertha Berlin,D,6.377,22
+24905,Sebastian Griesbeck,Union Berlin,M,6.495,22
+24228,Bryan Lasme,Arminia Bielefeld,F,6.632,22
+21155,Wilfried Kanga,Hertha Berlin,F,6.655,22
+133110,Tanguy Nianzou,Bayern Munich,D,6.695,22
+26237,Dominique Heintz,SC Freiburg,D,6.836,22
+25920,Danny Latza,FSV Mainz 05,M,6.636,22
+594,Vasilis Lampropoulos,VfL Bochum,D,6.691,22
+24850,Marcel Hartel,Arminia Bielefeld,M,6.886,22
+194682,Dickson Abiama,SpVgg Greuther Furth,F,6.568,22
+412,Amine Harit,FC Schalke 04,M,6.9,22
+148284,Bartosz Białek,VfL Wolfsburg,F,6.614,22
+7682,Christian Gebauer,Arminia Bielefeld,M,6.595,21
+80219,Jakov Medić,VfL Bochum,D,6.767,21
+10166,Reinier,Borussia Dortmund,M,6.524,21
+24810,Jhon Córdoba,Hertha Berlin,F,7.052,21
+125312,Fabian Nürnberger,SV Darmstadt 98,M,6.905,21
+19040,Erik Durm,Eintracht Frankfurt,M,6.833,21
+140612,Mathias Olesen,1. FC Köln,M,6.457,21
+163189,Malick Thiaw,FC Schalke 04,D,6.733,21
+24825,Philipp Klement,VfB Stuttgart,M,6.952,21
+48649,Andi Zeqiri,FC Augsburg,F,6.567,21
+26395,Patrick Drewes,VfL Bochum,G,6.767,21
+25315,Theodor Gebre Selassie,Werder Bremen,M,6.943,21
+2,Marwin Hitz,Borussia Dortmund,G,6.681,21
+380503,Bence Dárdai,VfL Wolfsburg,M,6.752,21
+25047,Tobias Kempe,SV Darmstadt 98,M,6.9,21
+5795,Mateo Klimowicz,VfB Stuttgart,M,6.671,21
+269531,Nnamdi Collins,Eintracht Frankfurt,D,6.819,21
+498,Sven Ulreich,Bayern Munich,G,6.705,21
+24962,László Bénes,Union Berlin,M,6.743,21
+25401,Gian-Luca Itter,SpVgg Greuther Furth,D,6.638,21
+1811,Almamy Touré,Eintracht Frankfurt,D,6.814,21
+339874,Oscar Højlund,Eintracht Frankfurt,M,6.705,20
+15,Thomas Delaney,Borussia Dortmund,M,6.895,20
+53678,Agustín Rogel,Hertha Berlin,D,6.46,20
+1,Roman Bürki,Borussia Dortmund,G,6.745,20
+25346,Jordan Torunarigha,Hertha Berlin,D,6.77,20
+25061,Armel Bella-Kotchap,VfL Bochum,D,6.775,20
+203014,Matthew Hoppe,FC Schalke 04,F,6.805,20
+108563,Rodrigo Zalazar,FC Schalke 04,M,6.89,20
+26453,Marco Komenda,Holstein Kiel,D,6.675,20
+25040,Fabian Holland,SV Darmstadt 98,M,6.785,20
+25322,Jean-Manuel Mbom,Werder Bremen,M,6.485,20
+1830,Gonçalo Paciência,VfL Bochum,F,6.845,20
+1813,Jetro Willems,SpVgg Greuther Furth,D,6.605,20
+37439,Ragnar Ache,Eintracht Frankfurt,F,6.615,20
+2866,Robin Quaison,FSV Mainz 05,F,6.855,20
+128793,David Jurásek,1899 Hoffenheim,D,6.6,20
+25165,Julian Green,SpVgg Greuther Furth,M,6.595,20
+314511,Antonio Nusa,RB Leipzig,M,6.925,20
+163032,Fabian Rieder,VfB Stuttgart,M,6.76,20
+8486,Eric Smith,FC St. Pauli,D,7.185,20
+26307,Daniel Didavi,VfB Stuttgart,M,6.75,20
+202580,Lasse Rosenboom,Holstein Kiel,M,6.765,20
+26309,Christian Gentner,Union Berlin,M,6.61,20
+533,Rasmus Kristensen,Eintracht Frankfurt,D,7.021,19
+24829,Sebastian Vasiliadis,Arminia Bielefeld,M,6.516,19
+25628,Jordan Beyer,Borussia Monchengladbach,D,6.863,19
+8673,Olivier Deman,Werder Bremen,D,6.637,19
+25908,Daniel Brosinski,FSV Mainz 05,D,6.616,19
+25277,Håvard Nielsen,SpVgg Greuther Furth,F,6.553,19
+986,Joel Pohjanpalo,Union Berlin,F,6.837,19
+19291,Saidy Janko,VfL Bochum,D,6.363,19
+19021,Håvard Nordtveit,1899 Hoffenheim,D,6.779,19
+36907,Myron Boadu,VfL Bochum,F,6.826,19
+24888,Hee-Chan Hwang,RB Leipzig,F,6.516,19
+39121,Chidera Ejuke,Hertha Berlin,F,6.789,19
+3013,Dawid Kownacki,Werder Bremen,F,6.621,19
+25353,Valentino Lazaro,Borussia Monchengladbach,M,6.716,19
+348888,Mert Kömür,FC Augsburg,M,6.663,19
+25302,Jan Morávek,FC Augsburg,M,6.447,19
+41578,David Zec,Holstein Kiel,D,6.722,18
+47696,Alexander Bernhardsson,Holstein Kiel,F,7.089,18
+25109,Florian Krüger,Arminia Bielefeld,F,6.572,18
+14704,Bartol Franjić,SV Darmstadt 98,M,6.461,18
+541,Jurgen Ekkelenkamp,Hertha Berlin,M,6.583,18
+2457,Sergio Córdova,Arminia Bielefeld,F,6.6,18
+25330,Yuya Osako,Werder Bremen,F,6.678,18
+404,Bastian Oczipka,FC Schalke 04,D,6.444,18
+24955,Mathias Honsak,SV Darmstadt 98,M,6.411,18
+1324,Ivan Šunjić,Hertha Berlin,M,6.656,18
+19322,Mike Van der Hoorn,Arminia Bielefeld,D,6.761,18
+25922,Levin Öztunali,Union Berlin,M,6.544,18
+970,Wendell,Bayer Leverkusen,D,6.8,18
+975,Julian Baumgartlinger,Bayer Leverkusen,M,6.956,18
+19069,Christoph Zimmermann,SV Darmstadt 98,D,6.689,18
+15931,Rasmus Carstensen,1. FC Köln,D,6.628,18
+306338,Marko Ivezić,Holstein Kiel,D,6.539,18
+322627,Fabio Chiarodia,Borussia Monchengladbach,D,6.644,18
+25819,Florian Pick,1. FC Heidenheim,M,6.594,18
+24792,Noah Katterbach,1. FC Köln,D,6.694,18
+1828,Luka Jović,Eintracht Frankfurt,F,6.794,18
+162720,Max Geschwill,Holstein Kiel,D,6.672,18
+25396,Pavao Pervan,VfL Wolfsburg,G,6.782,17
+304,Sadio Mané,Bayern Munich,F,6.835,17
+289460,Julián Malatini,Werder Bremen,D,6.876,17
+25178,Leart Paqarada,1. FC Köln,D,6.694,17
+179567,Lilian Egloff,VfB Stuttgart,M,6.535,17
+202755,Tim Breithaupt,FC Augsburg,M,6.6,17
+7305,Benedikt Pichler,Holstein Kiel,F,6.806,17
+19032,Ryan Sessegnon,1899 Hoffenheim,D,6.771,17
+25467,Benito Raman,FC Schalke 04,F,6.594,17
+197448,Yan Couto,Borussia Dortmund,D,6.712,17
+19202,Lee Buchanan,Werder Bremen,D,6.624,17
+26292,Alexander Meyer,Borussia Dortmund,G,6.959,17
+968,Aleksandar Dragović,Bayer Leverkusen,D,6.953,17
+24806,Nikolas Nartey,VfB Stuttgart,M,6.641,17
+19018,Timothy Fosu-Mensah,Bayer Leverkusen,D,6.694,17
+145059,Moritz-Broni Kwarteng,VfL Bochum,M,6.518,17
+24936,Jeremy Dudziak,SpVgg Greuther Furth,M,6.588,17
+26311,Erik Thommy,VfB Stuttgart,M,6.735,17
+202919,Maximilian Rosenfelder,SC Freiburg,D,6.659,17
+25292,Philipp Max,Eintracht Frankfurt,M,6.976,17
+24641,Budu Zivzivadze,1. FC Heidenheim,F,6.865,17
+319858,Henri Koudossou,FC Augsburg,D,6.6,17
+127631,Valentin Gendrey,1899 Hoffenheim,D,6.882,17
+328225,Brajan Gruda,FSV Mainz 05,F,7.171,17
+323974,Elias Saad,FC St. Pauli,F,6.888,17
+15732,Mikkel Kaufmann,Union Berlin,F,6.694,16
+1358,Eljif Elmas,RB Leipzig,M,6.594,16
+352375,Arthur,Bayer Leverkusen,D,6.631,16
+128853,Derrick Köhn,Werder Bremen,D,6.612,16
+119158,Herbert Bockhorn,VfL Bochum,D,6.681,16
+24788,Matthias Bader,SV Darmstadt 98,M,6.838,16
+135844,Juan José Perea,VfB Stuttgart,F,6.525,16
+45892,Andrej Ilić,Union Berlin,F,6.938,16
+25317,Niklas Moisander,Werder Bremen,D,6.712,16
+327861,Tim Drexler,1899 Hoffenheim,D,6.612,16
+327831,Aljoscha Kemlein,Union Berlin,M,6.675,16
+324957,Tom Rothe,Union Berlin,M,6.888,16
+138816,Ian Maatsen,Borussia Dortmund,D,7.244,16
+966,Sven Bender,Bayer Leverkusen,D,6.719,16
+25633,Oscar Wendt,Borussia Monchengladbach,D,6.581,16
+25630,Tony Jantschke,Borussia Monchengladbach,D,6.675,16
+26519,Hyun-Seok Hong,FSV Mainz 05,M,6.612,16
+24974,Aaron Seydel,SV Darmstadt 98,F,6.706,16
+2811,Steven Zuber,Eintracht Frankfurt,M,6.825,16
+6168,Omar Alderete,Hertha Berlin,D,6.85,16
+36888,Thomas Ouwejan,FC Schalke 04,D,6.65,16
+41104,João Palhinha,Bayern Munich,M,6.738,16
+339887,Can Uzun,Eintracht Frankfurt,M,6.731,16
+7197,Andrés Andrade,Arminia Bielefeld,D,6.656,16
+14276,Hrvoje Smolčić,Eintracht Frankfurt,D,6.873,15
+25121,Jannik Müller,SV Darmstadt 98,D,6.62,15
+1084,Marin Pongračić,Borussia Dortmund,D,6.62,15
+549,Václav Černý,VfL Wolfsburg,M,6.767,15
+1915,Bouna Sarr,Bayern Munich,D,6.693,15
+24917,Denis Thomalla,1. FC Heidenheim,F,6.673,15
+37242,Delano Burgzorg,FSV Mainz 05,F,6.553,15
+3395,Steve Mounié,FC Augsburg,F,6.72,15
+1372,Michael Frey,FC Schalke 04,F,6.687,15
+1165,Matheus Cunha,Hertha Berlin,F,7.173,15
+22179,Myziane Maolida,Hertha Berlin,F,6.427,15
+25927,Jean-Philippe Mateta,FSV Mainz 05,F,6.767,15
+334334,Keke Topp,Werder Bremen,F,6.753,15
+987,Paulinho,Bayer Leverkusen,F,6.76,15
+25340,Lukas Klünter,Hertha Berlin,D,6.56,15
+403,Matija Nastasić,FC Schalke 04,D,6.633,15
+25010,Anderson-Lenda Lucoqui,Arminia Bielefeld,D,6.7,15
+202731,Niklas Tauer,FSV Mainz 05,M,6.66,15
+25385,Noah Joel Sarenren Bazee,FC Augsburg,M,6.513,15
+2808,Admir Mehmedi,VfL Wolfsburg,M,6.673,15
+407,Benjamin Stambouli,FC Schalke 04,D,6.527,15
+25383,Florent Muslija,SC Freiburg,M,6.767,15
+14553,Nediljko Labrović,FC Augsburg,G,6.88,15
+280074,Nathaniel Brown,Eintracht Frankfurt,M,7.373,15
+25081,Miloš Pantović,VfL Bochum,F,6.807,15
+2751,Mathew Leckie,Hertha Berlin,M,6.627,15
+406,Salif Sané,FC Schalke 04,D,6.886,14
+25141,Sascha Burchert,SpVgg Greuther Furth,G,6.757,14
+7683,Emir Karić,SV Darmstadt 98,M,6.843,14
+47341,Marc Roca,Bayern Munich,M,6.686,14
+336224,Mats Pannewig,VfL Bochum,M,6.493,14
+202696,Igor Matanović,Eintracht Frankfurt,F,6.593,14
+368230,Julien Duranville,Borussia Dortmund,F,6.6,14
+1449,Jordi Osei-Tutu,VfL Bochum,D,6.571,14
+162723,Marco John,1899 Hoffenheim,M,6.657,14
+66055,Petar Musa,Union Berlin,F,6.736,14
+73868,Ricardo Pepi,FC Augsburg,F,6.586,14
+24913,Nikola Dovedan,1. FC Heidenheim,F,6.771,14
+26306,Gonzalo Castro,VfB Stuttgart,M,6.993,14
+514,Javi Martínez,Bayern Munich,M,6.714,14
+26315,Nicolás González,VfB Stuttgart,F,7.279,14
+2192,Tomáš Koubek,FC Augsburg,G,7.1,14
+1802,David Abraham,Eintracht Frankfurt,D,6.871,14
+91181,Florian Dietz,1. FC Köln,F,6.65,14
+158121,Ismail Jakobs,1. FC Köln,M,6.721,14
+977,Lars Bender,Bayer Leverkusen,D,7.036,14
+202727,Matondo-Merveille Papela,FSV Mainz 05,M,6.469,13
+25023,Reinhold Yabo,Arminia Bielefeld,M,6.454,13
+24994,Hamadi Al Ghaddioui,VfB Stuttgart,F,6.646,13
+40274,Adam Dźwigała,FC St. Pauli,D,6.669,13
+41799,Guilherme Ramos,Arminia Bielefeld,D,6.923,13
+280335,Frans Krätzig,1. FC Heidenheim,M,7.069,13
+203162,Can Bozdoğan,FC Schalke 04,M,6.4,13
+265884,Paxten Aaronson,Eintracht Frankfurt,M,6.546,13
+8683,Irvin Cardona,FC Augsburg,F,6.4,13
+25324,Milot Rashica,Werder Bremen,F,6.977,13
+47000,Danny Blum,VfL Bochum,F,6.946,13
+710,Kasim Adams,1899 Hoffenheim,D,6.777,13
+2195,Sacha Boey,Bayern Munich,D,6.754,13
+792,Justin Kluivert,RB Leipzig,F,6.631,13
+108519,Mateu Morey,Borussia Dortmund,D,6.9,13
+90731,Lars Ritzka,FC St. Pauli,D,6.754,13
+663,Martin Terrier,Bayer Leverkusen,F,6.931,13
+177745,Faride Alidou,1. FC Köln,F,6.662,13
+24914,Robert Glatzel,FSV Mainz 05,F,6.7,13
+550,Kasper Dolberg,1899 Hoffenheim,F,6.6,13
+24911,Norman Theuerkauf,1. FC Heidenheim,D,6.815,13
+1610,Giorgos Masouras,VfL Bochum,F,6.777,13
+1448,Shkodran Mustafi,FC Schalke 04,D,6.915,13
+368260,Gift Orban,1899 Hoffenheim,F,6.669,13
+7327,Alexander Prass,1899 Hoffenheim,D,6.938,13
+327871,Alexis Tibidi,VfB Stuttgart,F,6.667,12
+291476,David Datro Fofana,Union Berlin,F,6.575,12
+292218,Marin Ljubičić,Union Berlin,F,6.675,12
+19610,Omar Richards,Bayern Munich,D,6.792,12
+3403,Pierre Kunde,VfL Bochum,M,6.667,12
+128849,Maximilian Breunig,1. FC Heidenheim,F,6.65,12
+361981,Anrie Chase,VfB Stuttgart,D,6.725,12
+21146,Angelo Fulgini,FSV Mainz 05,M,6.692,12
+119771,Florian Flick,FC Schalke 04,M,6.575,12
+25627,Tobias Sippel,Borussia Monchengladbach,G,6.675,12
+1497,Bas Dost,Eintracht Frankfurt,F,7.058,12
+25466,Kenan Karaman,FC Schalke 04,F,6.558,12
+193720,Skelly Alvero,Werder Bremen,M,6.842,12
+286711,Linus Gechter,Hertha Berlin,D,6.65,12
+25049,Marvin Mehlem,SV Darmstadt 98,M,7.125,12
+203018,Mehmet Aydin,FC Schalke 04,M,6.617,12
+2383,Dimitris Limnios,1. FC Köln,M,6.65,12
+48497,Cédric Itten,SpVgg Greuther Furth,F,6.617,12
+25358,Javairô Dilrosun,Hertha Berlin,M,6.567,12
+280024,Robert Wagner,FC St. Pauli,M,6.467,12
+36987,Sam Lammers,Eintracht Frankfurt,F,6.542,12
+33019,Koji Miyoshi,VfL Bochum,M,6.558,12
+7106,Kelvin Yeboah,FC Augsburg,F,6.75,12
+39034,Andreas Linde,SpVgg Greuther Furth,G,6.783,12
+394734,Finn Jeltsch,VfB Stuttgart,D,6.75,12
+2852,Ludwig Augustinsson,Werder Bremen,M,7.075,12
+25155,Tobias Mohr,FC Schalke 04,M,6.858,12
+705,Ermin Bičakčić,1899 Hoffenheim,D,6.591,11
+18967,Leo Østigård,1899 Hoffenheim,D,6.8,11
+194750,El Bilal Touré,VfB Stuttgart,F,6.955,11
+25415,Daniel Ginczek,VfL Wolfsburg,F,6.518,11
+177661,Julian Justvan,SV Darmstadt 98,M,6.755,11
+1932,Jere Uronen,FC Schalke 04,D,6.609,11
+1145,Ibrahima Konaté,RB Leipzig,D,6.727,11
+1355,Tolga Ciğerci,Hertha Berlin,M,6.645,11
+24823,Klaus Gjasula,SV Darmstadt 98,D,6.4,11
+18981,Jürgen Locadia,VfL Bochum,F,6.782,11
+37639,Siebe Van Der Heyden,FC St. Pauli,D,6.609,11
+30527,Rogério,VfL Wolfsburg,D,6.609,11
+47058,Pep Biel,FC Augsburg,M,6.591,11
+10,Łukasz Piszczek,Borussia Dortmund,D,6.673,11
+282054,Clemens Riedel,SV Darmstadt 98,D,6.673,11
+48090,Thomas Isherwood,SV Darmstadt 98,D,6.409,11
+419,Nassim Boujellab,FC Schalke 04,M,6.509,11
+203153,Sava Cestic,1. FC Köln,D,6.573,11
+162170,Hugo Novoa Ramos,RB Leipzig,F,6.709,11
+105789,Darko Churlinov,VfB Stuttgart,M,6.618,11
+855,João Cancelo,Bayern Munich,D,6.755,11
+7541,João Victor,VfL Wolfsburg,M,6.645,11
+2298,Callum Hudson-Odoi,Bayer Leverkusen,M,6.564,11
+25018,Nils Seufert,Arminia Bielefeld,M,6.709,11
+178199,Andreas Müller,SV Darmstadt 98,M,6.59,10
+50873,George Bello,Arminia Bielefeld,D,6.46,10
+1920,Nemanja Radonjić,Hertha Berlin,M,6.58,10
+108475,Patric Pfeiffer,FC Augsburg,D,6.71,10
+25595,Cebio Soukou,Arminia Bielefeld,M,6.47,10
+25609,Patrick Erras,Holstein Kiel,D,6.94,10
+21570,Nicolas Cozza,VfL Wolfsburg,D,6.44,10
+129131,Tobias Raschl,SpVgg Greuther Furth,M,6.58,10
+138935,Carney Chukwuemeka,Borussia Dortmund,M,6.86,10
+203040,Tim Lemperle,1. FC Köln,F,6.51,10
+33017,Keita Endo,Union Berlin,F,6.59,10
+48456,Marvin Schulz,Holstein Kiel,M,6.62,10
+48345,Carl Johansson,Holstein Kiel,D,6.45,10
+48142,Karol Mets,FC St. Pauli,D,6.91,10
+25078,Robert Tesche,VfL Bochum,M,6.13,10
+2913,Chang-Hoon Kwon,SC Freiburg,M,6.51,10
+283753,Nikolas Veratschnig,FSV Mainz 05,D,6.567,9
+25273,Fabian Schnellhardt,SV Darmstadt 98,M,6.578,9
+2927,Michy Batshuayi,Eintracht Frankfurt,F,6.711,9
+40271,Thomas Dähne,Holstein Kiel,G,7.3,9
+38750,Brian Brobbey,RB Leipzig,F,6.578,9
+80,Emmanuel Dennis,1. FC Köln,F,6.611,9
+48629,Noah Loosli,VfL Bochum,D,6.567,9
+202501,Fisnik Asllani,1899 Hoffenheim,F,6.444,9
+551,Klaas-Jan Huntelaar,FC Schalke 04,F,6.644,9
+265386,Dominik Javorček,Holstein Kiel,D,6.544,9
+409,Nabil Bentaleb,FC Schalke 04,M,6.411,9
+202843,Kenneth Schmidt,SC Freiburg,D,6.478,9
+6904,Connor Metcalfe,FC St. Pauli,M,6.5,9
+18851,Max Meyer,1. FC Köln,M,6.744,9
+127928,Lino Tempelmann,SC Freiburg,M,6.633,9
+21582,Florent Mollet,FC Schalke 04,M,6.467,9
+387973,Max Moerstedt,1899 Hoffenheim,F,6.633,9
+334362,Damion Downs,1. FC Köln,F,6.544,9
+1442,Sead Kolašinac,FC Schalke 04,D,6.433,9
+342320,Kosta Nedeljković,RB Leipzig,D,6.811,9
+107087,Scott Banks,FC St. Pauli,F,6.411,9
+868,Sami Khedira,Hertha Berlin,M,6.811,9
+15916,Andreas Skov Olsen,VfL Wolfsburg,F,6.989,9
+354085,Fabio Torsiello,SV Darmstadt 98,F,6.344,9
+387643,Bazoumana Touré,1899 Hoffenheim,F,6.867,9
+153066,Fabio Carvalho,RB Leipzig,M,6.656,9
+405112,Shio Fukuda ,Borussia Monchengladbach,F,6.612,8
+7317,Abdourahmane Barry,SpVgg Greuther Furth,D,6.3,8
+286710,Derry Scherhant,Hertha Berlin,F,6.55,8
+280427,Grant-Leon Ranos,Borussia Monchengladbach,F,6.325,8
+413065,Noahkai Banks,FC Augsburg,D,6.725,8
+128350,Erencan Yardımcı,1899 Hoffenheim,F,6.525,8
+15972,Andreas Albers,FC St. Pauli,F,6.562,8
+162414,Aurèle Amenda,Eintracht Frankfurt,D,6.65,8
+119002,John Tolkin,Holstein Kiel,M,6.975,8
+110153,Tolu Arokodare,1. FC Köln,F,6.588,8
+906,Tahith Chong,Werder Bremen,M,6.575,8
+25530,Daniel-Kofi Kyereh,SC Freiburg,M,6.538,8
+203376,Jonas Urbig,Bayern Munich,G,6.712,8
+25333,Rune Jarstein,Hertha Berlin,G,6.75,8
+25142,Marius Funk,SpVgg Greuther Furth,G,6.238,8
+162707,Elye Wahi,Eintracht Frankfurt,F,6.45,8
+287927,Justin Diehl,1. FC Köln,F,6.543,7
+3003,Marcin Kamiński,FC Schalke 04,D,6.871,7
+7,Abdou Diallo,RB Leipzig,D,7.057,7
+406244,Johan Manzambi,SC Freiburg,M,6.729,7
+323449,Ameen Al-Dakhil,VfB Stuttgart,D,6.886,7
+8625,Chris Bedia,Union Berlin,F,6.714,7
+48563,Afimico Pululu,SpVgg Greuther Furth,F,6.486,7
+236955,Amin Sarr,VfL Wolfsburg,F,6.4,7
+47348,Borja Iglesias,Bayer Leverkusen,F,6.586,7
+198654,Daniel Svensson,Borussia Dortmund,M,7.371,7
+50863,James Sands,FC St. Pauli,M,6.757,7
+146009,Fraser Hornby,SV Darmstadt 98,F,6.557,7
+24843,Nicolai Rapp,Werder Bremen,M,6.543,7
+853,Leonardo Bonucci,Union Berlin,D,6.571,7
+15745,Mads Roerslev,VfL Wolfsburg,D,6.643,7
+24849,Akaki Gogia,Union Berlin,M,6.686,7
+19071,Emiliano Buendía,Bayer Leverkusen,M,6.971,7
+136740,Nikola Soldo,1. FC Köln,D,6.729,7
+119685,David Čolina,FC Augsburg,D,6.486,7
+119686,Daishawn Redan,Hertha Berlin,F,6.529,7
+18781,Demarai Gray,Bayer Leverkusen,M,6.786,7
+1615,Gil Dias,VfB Stuttgart,F,6.814,7
+336671,Renato Veiga,FC Augsburg,D,6.557,7
+362884,Kauã Santos,Eintracht Frankfurt,G,7.186,7
+286639,Bryan Zaragoza,Bayern Munich,F,6.733,6
+2911,Dong-Won Ji,FSV Mainz 05,F,6.533,6
+48203,Jordan Larsson,FC Schalke 04,F,6.483,6
+48371,Éder Balanta,FC Schalke 04,M,6.65,6
+279905,Bambasé Conté,1899 Hoffenheim,M,6.583,6
+25360,Dennis Jastrzembski,Hertha Berlin,F,6.567,6
+202909,Kerim Çalhanoğlu,FC Schalke 04,M,6.367,6
+203011,Julian Niehues,1. FC Heidenheim,M,6.7,6
+19522,Kristian Pedersen,1. FC Köln,D,6.583,6
+1717,Leo Greiml,FC Schalke 04,D,6.333,6
+123476,Filip Stojilković,SV Darmstadt 98,F,6.55,6
+30554,Luca Pellegrini,Eintracht Frankfurt,D,6.983,6
+201351,Andu Yobel Kelati,Holstein Kiel,M,6.75,6
+177452,Lukas Petkov,FC Augsburg,F,6.45,6
+1924,Maarten Vandevoordt,RB Leipzig,G,6.833,6
+162502,Marcel Lotka,Hertha Berlin,G,6.783,6
+163066,Luca Philipp,1899 Hoffenheim,G,6.85,6
+865,Douglas Costa,Bayern Munich,F,6.767,6
+1141,Marius Müller,VfL Wolfsburg,G,7.333,6
+24840,Florian Hübner,Union Berlin,D,6.9,6
+140947,Issa Kaboré,Werder Bremen,D,6.617,6
+353943,Nacho Ferri,Eintracht Frankfurt,F,6.617,6
+25285,Simon Asta,SpVgg Greuther Furth,D,6.333,6
+328262,Muhammed Damar,1899 Hoffenheim,M,6.367,6
+474789,Abdoulie Ceesay,FC St. Pauli,F,6.517,6
+318531,Yvandro Borges Sanches,Borussia Monchengladbach,F,6.62,5
+39058,Fredrik Andre Bjorkan,Hertha Berlin,D,6.32,5
+394667,Almugera Kabar,Borussia Dortmund,D,6.62,5
+349344,Luca Jaquez,VfB Stuttgart,D,6.68,5
+383665,Tidiam Gomis,RB Leipzig,F,6.68,5
+25802,Lennart Grill,Union Berlin,G,6.68,5
+547,Donny van de Beek,Eintracht Frankfurt,M,6.74,5
+14605,Ivan Prtajin,Union Berlin,F,6.58,5
+202017,Wahid Faghir,VfB Stuttgart,F,6.74,5
+708,Benjamin Hübner,1899 Hoffenheim,D,7.04,5
+15907,Jacob Christensen,1. FC Köln,M,6.66,5
+36905,Guus Til,SC Freiburg,M,6.56,5
+33578,Soichiro Kozuki,FC Schalke 04,M,6.88,5
+34183,Soma Novothny,VfL Bochum,F,6.74,5
+40984,Tymoteusz Puchacz,Holstein Kiel,M,6.6,5
+342188,Dženan Pejčinović,VfL Wolfsburg,F,6.5,5
+422,Ahmed Kutucu,FC Schalke 04,F,6.5,5
+237068,Aliou Balde,VfL Bochum,F,6.46,5
+16063,Frederik Franck Winther,FC Augsburg,D,6.64,5
+25398,William,FC Schalke 04,M,6.58,5
+36982,Michel Vlap,Arminia Bielefeld,M,6.92,5
+322508,Yusuf Kabadayi,FC Augsburg,F,6.8,5
+22097,Arnaud Nordin,FSV Mainz 05,F,6.7,5
+340155,Tiago Pereira Cardoso,Borussia Monchengladbach,G,7.6,5
+25160,Hans Nunoo Sarpei,SpVgg Greuther Furth,D,6.68,5
+25411,Felix Klaus,VfL Wolfsburg,M,6.6,4
+178749,Lazar Samardžić,RB Leipzig,M,6.55,4
+25014,Jóan Edmundsson,Arminia Bielefeld,M,6.6,4
+207236,Ömer Faruk Beyaz,VfB Stuttgart,M,6.45,4
+174933,Momo Cissé,VfB Stuttgart,M,6.45,4
+1972,Loris Karius,Union Berlin,G,7.0,4
+7341,Kilian Ludewig,FC Schalke 04,M,6.475,4
+28443,Attila Szalai,1899 Hoffenheim,D,6.425,4
+162964,Robin Hranáč,1899 Hoffenheim,D,6.425,4
+178405,Jan Olschowsky,Borussia Monchengladbach,G,6.925,4
+24820,Sebastian Schonlau,Hamburger SV,D,6.675,4
+25641,Keanan Bennetts,Borussia Monchengladbach,F,6.475,4
+25647,Ibrahima Traoré,Borussia Monchengladbach,F,6.725,4
+24880,Bakery Jatta,Hamburger SV,F,6.825,4
+7539,João Klauss,1899 Hoffenheim,F,6.55,4
+90829,Daniel Batz,FSV Mainz 05,G,7.125,4
+162718,Melayro Bogarde,1899 Hoffenheim,D,6.65,4
+327956,David Preu,Union Berlin,F,6.475,4
+314226,Lovro Zvonarek,Bayern Munich,M,6.6,4
+138804,Matěj Kovář,Bayer Leverkusen,G,7.175,4
+38124,Ludovit Reis,Hamburger SV,M,7.025,4
+37250,Lennart Czyborra,Arminia Bielefeld,D,6.025,4
+127850,Frank Ronstadt,SV Darmstadt 98,D,6.7,4
+126530,Daniel Peretz,Bayern Munich,G,6.3,4
+294,Naby Keïta,Werder Bremen,M,6.55,4
+25033,Daniel Heuer Fernandes,Hamburger SV,G,7.0,4
+48377,Marek Suchý,FC Augsburg,D,6.6,4
+125723,Thomas Keller,1. FC Heidenheim,M,6.6,4
+25359,Vedad Ibišević,FC Schalke 04,F,6.3,4
+531,Daley Blind,Bayern Munich,D,6.6,4
+202729,Marlon Mustapha,FSV Mainz 05,F,6.7,4
+2669,Mario Hermoso,Bayer Leverkusen,D,6.95,4
+48489,Miro Muheim,Hamburger SV,D,6.95,4
+24965,Jonas Meffert,Hamburger SV,M,7.0,4
+26356,Moritz Heyer,Hamburger SV,D,6.8,4
+279993,Anton Kade,Hertha Berlin,F,6.325,4
+24975,Philipp Pentke,1899 Hoffenheim,G,6.825,4
+26291,Jens Grahl,Eintracht Frankfurt,G,6.967,3
+19195,Anwar El Ghazi,FSV Mainz 05,M,6.733,3
+26245,Amir Abrashi,SC Freiburg,M,6.467,3
+343316,Jeanuël Belocian,Bayer Leverkusen,D,6.267,3
+108479,Blendi Idrizi,FC Schalke 04,M,7.067,3
+162079,Lasse Günther,FC Augsburg,F,6.7,3
+161940,Joscha Wosz,RB Leipzig,M,6.4,3
+1068,Jacek Góralski,VfL Bochum,M,6.733,3
+26626,Antonios Papadopoulos,Borussia Dortmund,M,6.633,3
+24924,Justin Hoogma,SpVgg Greuther Furth,D,6.567,3
+24867,Gideon Jung,SpVgg Greuther Furth,D,6.233,3
+969,Tin Jedvaj,Bayer Leverkusen,D,6.867,3
+971,Panagiotis Retsos,Bayer Leverkusen,D,6.6,3
+120310,Tomáš Ostrák,1. FC Köln,M,6.433,3
+203269,Yannik Lührs,Borussia Dortmund,D,6.433,3
+128903,Burak Ince,Arminia Bielefeld,M,6.567,3
+25363,Michael Esser,VfL Bochum,G,6.733,3
+25005,Brian Behrendt,Arminia Bielefeld,D,6.4,3
+26358,Braydon Manu,SV Darmstadt 98,M,6.567,3
+262845,Eduardo Quaresma,1899 Hoffenheim,D,6.733,3
+34171,Dong-jun Lee,Hertha Berlin,M,6.333,3
+47965,Erik Ahlstrand,FC St. Pauli,M,6.633,3
+25226,Alexander Brunst,SV Darmstadt 98,G,6.333,3
+280368,Samuel Bamba,VfL Bochum,F,6.567,3
+25321,Davy Klaassen,Werder Bremen,M,6.5,3
+397,Michael Langer,FC Schalke 04,G,6.433,3
+394740,David Odogu,VfL Wolfsburg,D,7.0,3
+397740,Kjell Wätjen,Borussia Dortmund,M,6.867,3
+371911,Jovan Milošević,VfB Stuttgart,F,6.4,3
+380978,Assan Ouédraogo,RB Leipzig,M,6.267,3
+324034,Gustavo Puerta,Bayer Leverkusen,M,6.7,3
+382492,Elias Baum,Eintracht Frankfurt,D,6.533,3

@@ -1,0 +1,352 @@
+team_a,team_b,matches_played,wins_a,wins_b,draws,win_rate_a,win_rate_b,draw_rate,goals_avg_a,goals_avg_b
+Alaves,Almeria,3,2,1,0,0.667,0.333,0.0,1.333,1.667
+Alaves,Athletic Club,10,2,5,3,0.2,0.5,0.3,0.4,1.0
+Alaves,Atletico Madrid,10,2,6,2,0.2,0.6,0.2,0.8,1.3
+Alaves,Barcelona,10,0,8,2,0.0,0.8,0.2,0.6,2.5
+Alaves,Cadiz,6,2,3,1,0.333,0.5,0.167,0.833,1.0
+Alaves,Celta Vigo,10,2,6,2,0.2,0.6,0.2,1.2,1.9
+Alaves,Eibar,10,5,1,4,0.5,0.1,0.4,1.2,0.7
+Alaves,Elche,6,3,3,0,0.5,0.5,0.0,1.167,1.167
+Alaves,Espanyol,10,4,5,1,0.4,0.5,0.1,1.1,1.3
+Alaves,Getafe,10,1,4,5,0.1,0.4,0.5,0.5,1.0
+Alaves,Girona,10,2,4,4,0.2,0.4,0.4,1.1,1.5
+Alaves,Granada CF,10,2,7,1,0.2,0.7,0.1,1.3,2.1
+Alaves,Huesca,9,5,3,1,0.556,0.333,0.111,1.222,0.889
+Alaves,Las Palmas,10,3,1,6,0.3,0.1,0.6,1.4,0.7
+Alaves,Leganes,10,2,2,6,0.2,0.2,0.6,1.3,1.3
+Alaves,Levante,10,4,4,2,0.4,0.4,0.2,0.8,1.2
+Alaves,Mallorca,9,2,4,3,0.222,0.444,0.333,0.667,0.778
+Alaves,Osasuna,10,3,4,3,0.3,0.4,0.3,1.1,1.5
+Alaves,Rayo Vallecano,10,4,6,0,0.4,0.6,0.0,0.9,1.0
+Alaves,Real Betis,10,3,4,3,0.3,0.4,0.3,0.9,1.2
+Alaves,Real Madrid,10,1,9,0,0.1,0.9,0.0,0.7,2.6
+Alaves,Real Sociedad,9,3,3,3,0.333,0.333,0.333,1.222,1.222
+Alaves,Sevilla,10,4,2,4,0.4,0.2,0.4,1.5,1.3
+Alaves,Valencia,10,5,3,2,0.5,0.3,0.2,1.0,1.1
+Alaves,Valladolid,9,6,2,1,0.667,0.222,0.111,1.444,0.667
+Alaves,Villarreal,10,3,4,3,0.3,0.4,0.3,1.2,1.9
+Almeria,Athletic Club,10,0,8,2,0.0,0.8,0.2,0.4,2.2
+Almeria,Atletico Madrid,10,1,5,4,0.1,0.5,0.4,1.2,1.8
+Almeria,Barcelona,10,1,9,0,0.1,0.9,0.0,0.6,3.0
+Almeria,Cadiz,10,4,2,4,0.4,0.2,0.4,1.9,1.1
+Almeria,Celta Vigo,8,2,4,2,0.25,0.5,0.25,1.625,2.0
+Almeria,Eibar,8,2,5,1,0.25,0.625,0.125,1.125,1.625
+Almeria,Elche,10,3,3,4,0.3,0.3,0.4,1.5,1.5
+Almeria,Espanyol,9,2,3,4,0.222,0.333,0.444,1.222,1.778
+Almeria,Getafe,10,4,5,1,0.4,0.5,0.1,0.9,1.4
+Almeria,Girona,10,3,4,3,0.3,0.4,0.3,1.0,1.8
+Almeria,Granada CF,10,4,3,3,0.4,0.3,0.3,1.5,1.5
+Almeria,Huesca,10,2,2,6,0.2,0.2,0.6,1.1,1.2
+Almeria,Las Palmas,10,4,3,3,0.4,0.3,0.3,1.1,0.8
+Almeria,Leganes,7,3,2,2,0.429,0.286,0.286,1.714,1.286
+Almeria,Levante,10,1,7,2,0.1,0.7,0.2,0.9,1.8
+Almeria,Mallorca,10,3,5,2,0.3,0.5,0.2,0.9,0.9
+Almeria,Osasuna,9,0,9,0,0.0,1.0,0.0,0.444,1.889
+Almeria,Rayo Vallecano,10,4,5,1,0.4,0.5,0.1,0.9,1.1
+Almeria,Real Betis,8,4,3,1,0.5,0.375,0.125,1.625,1.625
+Almeria,Real Madrid,10,0,9,1,0.0,0.9,0.1,0.9,3.7
+Almeria,Real Sociedad,10,2,5,3,0.2,0.5,0.3,1.3,2.1
+Almeria,Sevilla,10,2,7,1,0.2,0.7,0.1,1.3,2.1
+Almeria,Valencia,10,2,5,3,0.2,0.5,0.3,1.6,2.1
+Almeria,Valladolid,10,1,5,4,0.1,0.5,0.4,0.8,1.4
+Almeria,Villarreal,10,0,8,2,0.0,0.8,0.2,0.8,2.6
+Athletic Club,Atletico Madrid,10,5,5,0,0.5,0.5,0.0,1.0,0.7
+Athletic Club,Barcelona,9,0,8,1,0.0,0.889,0.111,0.111,2.111
+Athletic Club,Cadiz,8,5,2,1,0.625,0.25,0.125,2.25,0.625
+Athletic Club,Celta Vigo,10,5,4,1,0.5,0.4,0.1,1.3,1.3
+Athletic Club,Eibar,10,4,0,6,0.4,0.0,0.6,1.3,0.7
+Athletic Club,Elche,9,5,2,2,0.556,0.222,0.222,1.333,0.889
+Athletic Club,Espanyol,10,5,2,3,0.5,0.2,0.3,1.6,0.9
+Athletic Club,Getafe,10,2,2,6,0.2,0.2,0.6,1.0,0.9
+Athletic Club,Girona,10,4,4,2,0.4,0.4,0.2,1.5,1.5
+Athletic Club,Granada CF,10,3,4,3,0.3,0.4,0.3,1.0,1.4
+Athletic Club,Huesca,6,4,1,1,0.667,0.167,0.167,2.167,0.5
+Athletic Club,Las Palmas,10,5,2,3,0.5,0.2,0.3,1.5,0.9
+Athletic Club,Leganes,10,4,2,4,0.4,0.2,0.4,0.9,0.6
+Athletic Club,Levante,9,6,0,3,0.667,0.0,0.333,1.889,0.778
+Athletic Club,Mallorca,9,2,2,5,0.222,0.222,0.556,1.333,1.0
+Athletic Club,Osasuna,9,3,3,3,0.333,0.333,0.333,1.222,1.222
+Athletic Club,Rayo Vallecano,10,7,1,2,0.7,0.1,0.2,1.7,0.7
+Athletic Club,Real Betis,10,4,3,3,0.4,0.3,0.3,1.5,1.4
+Athletic Club,Real Madrid,10,2,7,1,0.2,0.7,0.1,0.5,1.6
+Athletic Club,Real Sociedad,10,3,5,2,0.3,0.5,0.2,0.9,1.3
+Athletic Club,Sevilla,10,4,4,2,0.4,0.4,0.2,1.1,0.9
+Athletic Club,Valencia,10,6,2,2,0.6,0.2,0.2,1.2,0.8
+Athletic Club,Valladolid,10,5,2,3,0.5,0.2,0.3,2.4,1.0
+Athletic Club,Villarreal,10,4,3,3,0.4,0.3,0.3,1.2,1.3
+Atletico Madrid,Barcelona,10,3,6,1,0.3,0.6,0.1,1.7,2.0
+Atletico Madrid,Cadiz,9,7,2,0,0.778,0.222,0.0,3.111,1.444
+Atletico Madrid,Celta Vigo,10,7,0,3,0.7,0.0,0.3,1.8,0.6
+Atletico Madrid,Eibar,10,7,1,2,0.7,0.1,0.2,1.8,0.8
+Atletico Madrid,Elche,10,8,1,1,0.8,0.1,0.1,1.9,0.3
+Atletico Madrid,Espanyol,10,4,1,5,0.4,0.1,0.5,1.8,1.3
+Atletico Madrid,Getafe,10,7,1,2,0.7,0.1,0.2,2.2,0.7
+Atletico Madrid,Girona,10,7,1,2,0.7,0.1,0.2,2.5,1.0
+Atletico Madrid,Granada CF,10,7,1,2,0.7,0.1,0.2,2.3,0.7
+Atletico Madrid,Huesca,4,3,0,1,0.75,0.0,0.25,2.0,0.0
+Atletico Madrid,Las Palmas,10,8,2,0,0.8,0.2,0.0,2.6,0.4
+Atletico Madrid,Leganes,10,5,1,4,0.5,0.1,0.4,1.2,0.3
+Atletico Madrid,Levante,10,4,2,4,0.4,0.2,0.4,1.3,1.0
+Atletico Madrid,Mallorca,10,6,3,1,0.6,0.3,0.1,1.3,0.6
+Atletico Madrid,Osasuna,10,8,2,0,0.8,0.2,0.0,1.5,0.7
+Atletico Madrid,Rayo Vallecano,10,7,1,2,0.7,0.1,0.2,2.2,0.9
+Atletico Madrid,Real Betis,10,7,2,1,0.7,0.2,0.1,1.9,0.6
+Atletico Madrid,Real Madrid,7,1,3,3,0.143,0.429,0.429,1.714,1.714
+Atletico Madrid,Real Sociedad,9,5,0,4,0.556,0.0,0.444,1.778,0.778
+Atletico Madrid,Sevilla,10,7,2,1,0.7,0.2,0.1,2.1,0.9
+Atletico Madrid,Valencia,10,8,1,1,0.8,0.1,0.1,2.3,1.0
+Atletico Madrid,Valladolid,10,9,0,1,0.9,0.0,0.1,2.6,0.7
+Atletico Madrid,Villarreal,10,4,1,5,0.4,0.1,0.5,1.8,1.3
+Barcelona,Cadiz,8,4,2,2,0.5,0.25,0.25,1.375,0.5
+Barcelona,Celta Vigo,10,6,2,2,0.6,0.2,0.2,2.4,1.8
+Barcelona,Eibar,10,8,0,2,0.8,0.0,0.2,3.1,0.6
+Barcelona,Elche,10,10,0,0,1.0,0.0,0.0,3.2,0.5
+Barcelona,Espanyol,10,7,0,3,0.7,0.0,0.3,2.2,0.9
+Barcelona,Getafe,10,6,0,4,0.6,0.0,0.4,1.7,0.4
+Barcelona,Girona,10,6,3,1,0.6,0.3,0.1,2.1,1.4
+Barcelona,Granada CF,9,3,2,4,0.333,0.222,0.444,1.889,1.333
+Barcelona,Huesca,4,3,0,1,0.75,0.0,0.25,3.25,0.75
+Barcelona,Las Palmas,10,8,1,1,0.8,0.1,0.1,2.3,0.7
+Barcelona,Leganes,10,8,2,0,0.8,0.2,0.0,2.2,0.7
+Barcelona,Levante,10,8,1,1,0.8,0.1,0.1,2.3,1.1
+Barcelona,Mallorca,10,9,0,1,0.9,0.0,0.1,2.2,0.4
+Barcelona,Osasuna,10,8,1,1,0.8,0.1,0.1,2.1,0.8
+Barcelona,Rayo Vallecano,10,4,3,3,0.4,0.3,0.3,1.0,0.7
+Barcelona,Real Betis,9,7,0,2,0.778,0.0,0.222,3.333,1.222
+Barcelona,Real Madrid,9,5,4,0,0.556,0.444,0.0,2.556,2.111
+Barcelona,Real Sociedad,10,7,3,0,0.7,0.3,0.0,1.7,0.7
+Barcelona,Sevilla,10,8,1,1,0.8,0.1,0.1,2.6,1.0
+Barcelona,Valencia,10,9,0,1,0.9,0.0,0.1,3.4,0.7
+Barcelona,Valladolid,10,9,1,0,0.9,0.1,0.0,2.6,0.5
+Barcelona,Villarreal,10,7,3,0,0.7,0.3,0.0,2.7,1.6
+Cadiz,Celta Vigo,8,2,2,4,0.25,0.25,0.5,0.75,1.375
+Cadiz,Eibar,6,3,2,1,0.5,0.333,0.167,0.833,0.667
+Cadiz,Elche,10,1,4,5,0.1,0.4,0.5,0.9,1.2
+Cadiz,Espanyol,9,3,3,3,0.333,0.333,0.333,0.889,1.111
+Cadiz,Getafe,10,3,4,3,0.3,0.4,0.3,1.0,1.3
+Cadiz,Girona,9,3,4,2,0.333,0.444,0.222,1.0,1.222
+Cadiz,Granada CF,10,3,2,5,0.3,0.2,0.5,0.6,0.6
+Cadiz,Huesca,10,5,3,2,0.5,0.3,0.2,1.3,0.8
+Cadiz,Las Palmas,10,4,3,3,0.4,0.3,0.3,1.1,0.8
+Cadiz,Leganes,1,0,0,1,0.0,0.0,1.0,1.0,1.0
+Cadiz,Levante,8,1,0,7,0.125,0.0,0.875,1.125,0.875
+Cadiz,Mallorca,10,1,3,6,0.1,0.3,0.6,0.8,0.9
+Cadiz,Osasuna,10,0,8,2,0.0,0.8,0.2,0.6,1.8
+Cadiz,Rayo Vallecano,10,2,2,6,0.2,0.2,0.6,0.9,1.2
+Cadiz,Real Betis,10,1,5,4,0.1,0.5,0.4,0.5,0.9
+Cadiz,Real Madrid,8,1,5,2,0.125,0.625,0.25,0.375,1.75
+Cadiz,Real Sociedad,8,0,6,2,0.0,0.75,0.25,0.125,1.625
+Cadiz,Sevilla,9,1,6,2,0.111,0.667,0.222,0.556,1.556
+Cadiz,Valencia,9,3,3,3,0.333,0.333,0.333,0.889,1.222
+Cadiz,Valladolid,10,3,3,4,0.3,0.3,0.4,0.6,0.7
+Cadiz,Villarreal,8,2,2,4,0.25,0.25,0.5,1.0,1.0
+Celta Vigo,Eibar,10,3,4,3,0.3,0.4,0.3,1.1,0.7
+Celta Vigo,Elche,10,5,3,2,0.5,0.3,0.2,1.0,0.7
+Celta Vigo,Espanyol,9,2,4,3,0.222,0.444,0.333,1.222,1.444
+Celta Vigo,Getafe,10,3,4,3,0.3,0.4,0.3,1.1,1.2
+Celta Vigo,Girona,10,3,3,4,0.3,0.3,0.4,1.2,1.2
+Celta Vigo,Granada CF,10,6,1,3,0.6,0.1,0.3,1.4,0.6
+Celta Vigo,Huesca,4,3,0,1,0.75,0.0,0.25,2.75,1.75
+Celta Vigo,Las Palmas,10,5,2,3,0.5,0.2,0.3,2.4,1.6
+Celta Vigo,Leganes,10,4,4,2,0.4,0.4,0.2,0.8,0.9
+Celta Vigo,Levante,10,5,3,2,0.5,0.3,0.2,1.8,1.6
+Celta Vigo,Mallorca,10,4,3,3,0.4,0.3,0.3,1.2,0.9
+Celta Vigo,Osasuna,10,4,4,2,0.4,0.4,0.2,1.3,1.1
+Celta Vigo,Rayo Vallecano,10,3,2,5,0.3,0.2,0.5,1.1,0.5
+Celta Vigo,Real Betis,10,5,1,4,0.5,0.1,0.4,1.7,1.2
+Celta Vigo,Real Madrid,9,1,8,0,0.111,0.889,0.0,0.889,2.222
+Celta Vigo,Real Sociedad,10,2,5,3,0.2,0.5,0.3,0.9,1.2
+Celta Vigo,Sevilla,10,3,3,4,0.3,0.3,0.4,1.5,1.5
+Celta Vigo,Valencia,10,4,4,2,0.4,0.4,0.2,1.7,1.6
+Celta Vigo,Valladolid,10,3,2,5,0.3,0.2,0.5,1.4,1.2
+Celta Vigo,Villarreal,10,3,4,3,0.3,0.4,0.3,1.9,1.8
+Eibar,Elche,9,2,6,1,0.222,0.667,0.111,0.444,1.0
+Eibar,Espanyol,10,4,3,3,0.4,0.3,0.3,1.8,1.3
+Eibar,Getafe,10,2,3,5,0.2,0.3,0.5,0.8,0.9
+Eibar,Girona,8,7,1,0,0.875,0.125,0.0,2.5,1.0
+Eibar,Granada CF,10,6,1,3,0.6,0.1,0.3,1.9,0.7
+Eibar,Huesca,10,6,3,1,0.6,0.3,0.1,1.6,1.3
+Eibar,Las Palmas,10,5,3,2,0.5,0.3,0.2,1.4,1.1
+Eibar,Leganes,10,3,3,4,0.3,0.3,0.4,0.9,0.9
+Eibar,Levante,10,2,3,5,0.2,0.3,0.5,1.2,1.0
+Eibar,Mallorca,3,0,3,0,0.0,1.0,0.0,1.0,2.0
+Eibar,Osasuna,6,0,3,3,0.0,0.5,0.5,0.667,1.333
+Eibar,Rayo Vallecano,7,4,2,1,0.571,0.286,0.143,1.286,1.0
+Eibar,Real Betis,10,4,2,4,0.4,0.2,0.4,1.5,0.9
+Eibar,Real Madrid,10,1,8,1,0.1,0.8,0.1,0.9,2.4
+Eibar,Real Sociedad,10,2,5,3,0.2,0.5,0.3,1.0,1.7
+Eibar,Sevilla,10,3,5,2,0.3,0.5,0.2,1.3,1.7
+Eibar,Valencia,10,5,2,3,0.5,0.2,0.3,1.1,0.7
+Eibar,Valladolid,10,4,4,2,0.4,0.4,0.2,1.5,1.3
+Eibar,Villarreal,10,4,5,1,0.4,0.5,0.1,1.0,1.7
+Elche,Espanyol,10,2,3,5,0.2,0.3,0.5,1.3,1.5
+Elche,Getafe,10,3,4,3,0.3,0.4,0.3,1.0,1.2
+Elche,Girona,10,5,4,1,0.5,0.4,0.1,1.0,0.9
+Elche,Granada CF,10,2,4,4,0.2,0.4,0.4,0.8,1.0
+Elche,Huesca,10,2,5,3,0.2,0.5,0.3,0.8,1.3
+Elche,Las Palmas,5,2,1,2,0.4,0.2,0.4,1.6,0.8
+Elche,Leganes,3,2,1,0,0.667,0.333,0.0,1.0,1.0
+Elche,Levante,10,1,6,3,0.1,0.6,0.3,1.0,1.7
+Elche,Mallorca,10,4,2,4,0.4,0.2,0.4,1.3,1.0
+Elche,Osasuna,10,0,3,7,0.0,0.3,0.7,0.9,1.3
+Elche,Rayo Vallecano,10,4,4,2,0.4,0.4,0.2,1.7,1.2
+Elche,Real Betis,10,2,5,3,0.2,0.5,0.3,0.9,1.7
+Elche,Real Madrid,9,0,6,3,0.0,0.667,0.333,0.889,2.444
+Elche,Real Sociedad,10,1,8,1,0.1,0.8,0.1,0.4,1.8
+Elche,Sevilla,10,1,5,4,0.1,0.5,0.4,0.8,1.9
+Elche,Valencia,10,2,6,2,0.2,0.6,0.2,0.8,1.7
+Elche,Valladolid,10,1,2,7,0.1,0.2,0.7,1.1,1.1
+Elche,Villarreal,10,2,5,3,0.2,0.5,0.3,1.1,1.9
+Espanyol,Getafe,10,5,4,1,0.5,0.4,0.1,0.9,0.7
+Espanyol,Girona,10,0,5,5,0.0,0.5,0.5,0.6,1.4
+Espanyol,Granada CF,10,4,2,4,0.4,0.2,0.4,1.3,1.1
+Espanyol,Huesca,6,2,0,4,0.333,0.0,0.667,1.0,0.5
+Espanyol,Las Palmas,10,3,4,3,0.3,0.4,0.3,1.1,0.8
+Espanyol,Leganes,10,3,5,2,0.3,0.5,0.2,0.8,1.1
+Espanyol,Levante,10,5,1,4,0.5,0.1,0.4,1.8,1.3
+Espanyol,Mallorca,10,5,4,1,0.5,0.4,0.1,1.4,1.3
+Espanyol,Osasuna,10,1,5,4,0.1,0.5,0.4,0.5,1.2
+Espanyol,Rayo Vallecano,10,4,6,0,0.4,0.6,0.0,1.1,1.2
+Espanyol,Real Betis,10,1,6,3,0.1,0.6,0.3,0.9,1.7
+Espanyol,Real Madrid,10,2,8,0,0.2,0.8,0.0,0.8,2.4
+Espanyol,Real Sociedad,10,1,8,1,0.1,0.8,0.1,0.9,1.8
+Espanyol,Sevilla,10,1,6,3,0.1,0.6,0.3,1.0,1.8
+Espanyol,Valencia,10,1,3,6,0.1,0.3,0.6,1.4,1.6
+Espanyol,Valladolid,10,5,4,1,0.5,0.4,0.1,1.3,1.0
+Espanyol,Villarreal,10,1,8,1,0.1,0.8,0.1,0.7,2.1
+Getafe,Girona,10,5,3,2,0.5,0.3,0.2,1.3,1.3
+Getafe,Granada CF,10,4,3,3,0.4,0.3,0.3,1.4,1.0
+Getafe,Huesca,8,4,0,4,0.5,0.0,0.5,1.5,0.625
+Getafe,Las Palmas,8,4,3,1,0.5,0.375,0.125,1.625,1.625
+Getafe,Leganes,10,4,3,3,0.4,0.3,0.3,1.0,0.8
+Getafe,Levante,10,2,4,4,0.2,0.4,0.4,0.8,1.0
+Getafe,Mallorca,10,4,4,2,0.4,0.4,0.2,0.8,0.8
+Getafe,Osasuna,10,5,2,3,0.5,0.2,0.3,1.5,1.1
+Getafe,Rayo Vallecano,10,0,3,7,0.0,0.3,0.7,0.2,0.8
+Getafe,Real Betis,10,2,5,3,0.2,0.5,0.3,0.7,1.3
+Getafe,Real Madrid,10,2,8,0,0.2,0.8,0.0,0.3,1.2
+Getafe,Real Sociedad,10,2,4,4,0.2,0.4,0.4,1.1,1.2
+Getafe,Sevilla,10,3,6,1,0.3,0.6,0.1,0.9,1.0
+Getafe,Valencia,10,2,6,2,0.2,0.6,0.2,0.4,1.5
+Getafe,Valladolid,9,2,5,2,0.222,0.556,0.222,1.111,1.0
+Getafe,Villarreal,10,1,5,4,0.1,0.5,0.4,0.7,1.2
+Girona,Granada CF,2,2,0,0,1.0,0.0,0.0,5.5,1.0
+Girona,Huesca,9,5,3,1,0.556,0.333,0.111,1.111,1.0
+Girona,Las Palmas,10,6,1,3,0.6,0.1,0.3,1.2,0.5
+Girona,Leganes,10,5,1,4,0.5,0.1,0.4,1.5,0.7
+Girona,Levante,8,2,3,3,0.25,0.375,0.375,1.25,1.75
+Girona,Mallorca,10,4,5,1,0.4,0.5,0.1,1.4,1.4
+Girona,Osasuna,10,5,3,2,0.5,0.3,0.2,1.6,0.9
+Girona,Rayo Vallecano,10,3,4,3,0.3,0.4,0.3,1.5,1.5
+Girona,Real Betis,10,1,6,3,0.1,0.6,0.3,1.1,1.7
+Girona,Real Madrid,10,2,5,3,0.2,0.5,0.3,1.0,2.1
+Girona,Real Sociedad,10,1,4,5,0.1,0.4,0.5,1.0,1.8
+Girona,Sevilla,10,6,3,1,0.6,0.3,0.1,1.6,1.0
+Girona,Valencia,10,5,4,1,0.5,0.4,0.1,1.2,1.1
+Girona,Valladolid,10,5,3,2,0.5,0.3,0.2,1.2,0.8
+Girona,Villarreal,10,2,7,1,0.2,0.7,0.1,0.6,1.7
+Granada CF,Huesca,10,3,3,4,0.3,0.3,0.4,1.6,1.5
+Granada CF,Las Palmas,10,2,3,5,0.2,0.3,0.5,0.8,1.1
+Granada CF,Leganes,8,2,5,1,0.25,0.625,0.125,0.375,0.75
+Granada CF,Levante,10,1,5,4,0.1,0.5,0.4,1.2,1.8
+Granada CF,Mallorca,10,7,2,1,0.7,0.2,0.1,2.1,1.1
+Granada CF,Osasuna,10,5,4,1,0.5,0.4,0.1,1.3,0.9
+Granada CF,Rayo Vallecano,10,0,8,2,0.0,0.8,0.2,0.8,2.3
+Granada CF,Real Betis,10,3,4,3,0.3,0.4,0.3,1.4,1.3
+Granada CF,Real Madrid,10,0,10,0,0.0,1.0,0.0,0.5,3.2
+Granada CF,Real Sociedad,10,2,8,0,0.2,0.8,0.0,1.3,2.3
+Granada CF,Sevilla,10,3,7,0,0.3,0.7,0.0,0.7,1.8
+Granada CF,Valencia,10,2,6,2,0.2,0.6,0.2,1.0,1.7
+Granada CF,Valladolid,10,5,4,1,0.5,0.4,0.1,1.5,1.4
+Granada CF,Villarreal,10,0,6,4,0.0,0.6,0.4,1.1,2.5
+Huesca,Las Palmas,8,3,3,2,0.375,0.375,0.25,0.75,0.75
+Huesca,Leganes,9,2,5,2,0.222,0.556,0.222,0.667,1.222
+Huesca,Levante,10,2,2,6,0.2,0.2,0.6,1.3,1.0
+Huesca,Mallorca,3,2,1,0,0.667,0.333,0.0,1.0,1.333
+Huesca,Osasuna,9,3,3,3,0.333,0.333,0.333,1.111,1.0
+Huesca,Rayo Vallecano,9,2,5,2,0.222,0.556,0.222,0.667,1.444
+Huesca,Real Betis,5,1,4,0,0.2,0.8,0.0,0.6,1.4
+Huesca,Real Madrid,4,0,4,0,0.0,1.0,0.0,1.0,2.5
+Huesca,Real Sociedad,6,1,3,2,0.167,0.5,0.333,0.833,2.167
+Huesca,Sevilla,4,1,3,0,0.25,0.75,0.0,0.75,1.25
+Huesca,Valencia,4,0,2,2,0.0,0.5,0.5,1.0,2.25
+Huesca,Valladolid,10,3,6,1,0.3,0.6,0.1,1.3,1.6
+Huesca,Villarreal,4,0,0,4,0.0,0.0,1.0,1.0,1.0
+Las Palmas,Leganes,10,4,4,2,0.4,0.4,0.2,1.0,1.1
+Las Palmas,Levante,6,0,3,3,0.0,0.5,0.5,0.667,1.333
+Las Palmas,Mallorca,8,1,4,3,0.125,0.5,0.375,1.125,1.625
+Las Palmas,Osasuna,8,2,2,4,0.25,0.25,0.5,1.875,1.5
+Las Palmas,Rayo Vallecano,10,2,5,3,0.2,0.5,0.3,0.9,1.2
+Las Palmas,Real Betis,10,3,5,2,0.3,0.5,0.2,0.9,1.0
+Las Palmas,Real Madrid,10,0,7,3,0.0,0.7,0.3,1.0,2.5
+Las Palmas,Real Sociedad,10,2,5,3,0.2,0.5,0.3,0.7,1.3
+Las Palmas,Sevilla,10,0,9,1,0.0,0.9,0.1,0.4,1.5
+Las Palmas,Valencia,10,6,3,1,0.6,0.3,0.1,1.9,1.3
+Las Palmas,Valladolid,6,3,1,2,0.5,0.167,0.333,1.167,1.0
+Las Palmas,Villarreal,10,4,5,1,0.4,0.5,0.1,1.0,1.4
+Leganes,Levante,10,3,4,3,0.3,0.4,0.3,1.2,1.4
+Leganes,Mallorca,6,1,3,2,0.167,0.5,0.333,0.333,0.667
+Leganes,Osasuna,6,1,3,2,0.167,0.5,0.333,1.0,1.167
+Leganes,Rayo Vallecano,9,2,5,2,0.222,0.556,0.222,0.778,1.333
+Leganes,Real Betis,10,3,6,1,0.3,0.6,0.1,1.5,1.5
+Leganes,Real Madrid,10,1,7,2,0.1,0.7,0.2,1.0,2.6
+Leganes,Real Sociedad,10,2,5,3,0.2,0.5,0.3,1.1,2.0
+Leganes,Sevilla,10,3,4,3,0.3,0.4,0.3,1.1,1.2
+Leganes,Valencia,10,1,4,5,0.1,0.4,0.5,0.4,1.0
+Leganes,Valladolid,10,4,3,3,0.4,0.3,0.3,1.6,0.9
+Leganes,Villarreal,10,2,7,1,0.2,0.7,0.1,1.0,2.0
+Levante,Mallorca,10,5,2,3,0.5,0.2,0.3,1.5,0.9
+Levante,Osasuna,10,3,5,2,0.3,0.5,0.2,0.8,1.2
+Levante,Rayo Vallecano,10,4,4,2,0.4,0.4,0.2,1.6,1.6
+Levante,Real Betis,10,4,5,1,0.4,0.5,0.1,2.1,2.1
+Levante,Real Madrid,10,3,6,1,0.3,0.6,0.1,1.2,2.4
+Levante,Real Sociedad,10,3,4,3,0.3,0.4,0.3,1.0,1.3
+Levante,Sevilla,10,1,8,1,0.1,0.8,0.1,1.2,2.6
+Levante,Valencia,9,1,5,3,0.111,0.556,0.333,0.778,1.444
+Levante,Valladolid,10,5,1,4,0.5,0.1,0.4,1.8,0.8
+Levante,Villarreal,8,2,5,1,0.25,0.625,0.125,0.875,2.125
+Mallorca,Osasuna,10,2,3,5,0.2,0.3,0.5,1.3,1.3
+Mallorca,Rayo Vallecano,10,6,2,2,0.6,0.2,0.2,1.6,0.7
+Mallorca,Real Betis,10,1,8,1,0.1,0.8,0.1,0.6,1.6
+Mallorca,Real Madrid,10,2,7,1,0.2,0.7,0.1,0.7,1.8
+Mallorca,Real Sociedad,9,2,5,2,0.222,0.556,0.222,0.556,0.778
+Mallorca,Sevilla,10,3,3,4,0.3,0.3,0.4,1.1,0.9
+Mallorca,Valencia,10,4,2,4,0.4,0.2,0.4,1.3,0.9
+Mallorca,Valladolid,10,3,6,1,0.3,0.6,0.1,1.1,1.8
+Mallorca,Villarreal,10,2,6,2,0.2,0.6,0.2,0.9,1.6
+Osasuna,Rayo Vallecano,10,6,3,1,0.6,0.3,0.1,1.6,1.0
+Osasuna,Real Betis,9,1,6,2,0.111,0.667,0.222,0.889,1.889
+Osasuna,Real Madrid,10,1,7,2,0.1,0.7,0.2,0.8,2.3
+Osasuna,Real Sociedad,9,4,5,0,0.444,0.556,0.0,1.0,1.556
+Osasuna,Sevilla,9,3,2,4,0.333,0.222,0.444,0.889,0.889
+Osasuna,Valencia,10,3,5,2,0.3,0.5,0.2,1.0,1.4
+Osasuna,Valladolid,9,4,1,4,0.444,0.111,0.444,1.222,0.667
+Osasuna,Villarreal,10,2,5,3,0.2,0.5,0.3,1.2,2.0
+Rayo Vallecano,Real Betis,10,1,4,5,0.1,0.4,0.5,1.0,1.3
+Rayo Vallecano,Real Madrid,10,1,5,4,0.1,0.5,0.4,1.1,1.5
+Rayo Vallecano,Real Sociedad,10,2,3,5,0.2,0.3,0.5,1.1,1.4
+Rayo Vallecano,Sevilla,10,1,4,5,0.1,0.4,0.5,0.8,1.3
+Rayo Vallecano,Valencia,10,3,1,6,0.3,0.1,0.6,1.0,0.7
+Rayo Vallecano,Valladolid,10,5,3,2,0.5,0.3,0.2,1.2,1.1
+Rayo Vallecano,Villarreal,10,2,6,2,0.2,0.6,0.2,0.6,2.0
+Real Betis,Real Madrid,10,1,4,5,0.1,0.4,0.5,0.5,1.2
+Real Betis,Real Sociedad,9,3,3,3,0.333,0.333,0.333,0.889,0.667
+Real Betis,Sevilla,10,2,3,5,0.2,0.3,0.5,1.0,1.0
+Real Betis,Valencia,9,4,2,3,0.444,0.222,0.333,1.667,1.333
+Real Betis,Valladolid,10,5,3,2,0.5,0.3,0.2,1.6,0.8
+Real Betis,Villarreal,10,4,4,2,0.4,0.4,0.2,1.3,1.4
+Real Madrid,Real Sociedad,9,7,1,1,0.778,0.111,0.111,1.556,0.556
+Real Madrid,Sevilla,10,8,0,2,0.8,0.0,0.2,2.2,1.0
+Real Madrid,Valencia,9,6,2,1,0.667,0.222,0.111,2.444,0.889
+Real Madrid,Valladolid,10,9,0,1,0.9,0.0,0.1,2.4,0.2
+Real Madrid,Villarreal,10,6,2,2,0.6,0.2,0.2,2.3,1.4
+Real Sociedad,Sevilla,10,5,3,2,0.5,0.3,0.2,1.3,1.0
+Real Sociedad,Valencia,10,3,2,5,0.3,0.2,0.5,0.9,0.6
+Real Sociedad,Valladolid,10,3,3,4,0.3,0.3,0.4,1.0,0.8
+Real Sociedad,Villarreal,10,4,5,1,0.4,0.5,0.1,1.4,1.7
+Sevilla,Valencia,10,2,3,5,0.2,0.3,0.5,1.0,1.0
+Sevilla,Valladolid,10,6,0,4,0.6,0.0,0.4,1.7,0.5
+Sevilla,Villarreal,10,2,5,3,0.2,0.5,0.3,1.2,1.9
+Valencia,Valladolid,10,6,2,2,0.6,0.2,0.2,1.4,0.7
+Valencia,Villarreal,10,2,5,3,0.2,0.5,0.3,1.0,1.3
+Valladolid,Villarreal,10,2,6,2,0.2,0.6,0.2,0.6,1.8

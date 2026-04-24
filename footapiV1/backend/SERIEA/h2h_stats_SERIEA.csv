@@ -1,0 +1,378 @@
+team_a,team_b,matches_played,wins_a,wins_b,draws,win_rate_a,win_rate_b,draw_rate,goals_avg_a,goals_avg_b
+AC Milan,AS Roma,9,3,4,2,0.333,0.444,0.222,1.444,1.667
+AC Milan,Atalanta,10,3,4,3,0.3,0.4,0.3,1.4,1.3
+AC Milan,Benevento,4,2,1,1,0.5,0.25,0.25,1.5,0.75
+AC Milan,Bologna,10,5,2,3,0.5,0.2,0.3,1.5,0.7
+AC Milan,Cagliari,10,7,0,3,0.7,0.0,0.3,2.4,0.8
+AC Milan,Como,4,3,0,1,0.75,0.0,0.25,2.0,1.0
+AC Milan,Cremonese,4,1,1,2,0.25,0.25,0.5,1.0,0.75
+AC Milan,Crotone,6,5,0,1,0.833,0.0,0.167,2.167,0.333
+AC Milan,Empoli,10,8,0,2,0.8,0.0,0.2,2.1,0.4
+AC Milan,Fiorentina,10,5,3,2,0.5,0.3,0.2,1.6,1.4
+AC Milan,Frosinone,6,4,0,2,0.667,0.0,0.333,2.5,1.333
+AC Milan,Genoa,9,5,0,4,0.556,0.0,0.444,1.778,0.889
+AC Milan,Hellas Verona,10,10,0,0,1.0,0.0,0.0,2.2,0.6
+AC Milan,Inter,10,5,3,2,0.5,0.3,0.2,1.4,1.3
+AC Milan,Juventus,9,3,2,4,0.333,0.222,0.444,0.556,0.444
+AC Milan,Lazio,10,5,4,1,0.5,0.4,0.1,1.1,1.1
+AC Milan,Lecce,10,8,0,2,0.8,0.0,0.2,2.5,0.7
+AC Milan,Monza,8,7,1,0,0.875,0.125,0.0,2.5,0.875
+AC Milan,Napoli,10,4,4,2,0.4,0.4,0.2,1.2,1.1
+AC Milan,Parma,10,5,2,3,0.5,0.2,0.3,1.8,1.3
+AC Milan,Salernitana,6,2,0,4,0.333,0.0,0.667,2.0,1.5
+AC Milan,Sampdoria,9,6,1,2,0.667,0.111,0.222,1.778,0.667
+AC Milan,Sassuolo,10,4,3,3,0.4,0.3,0.3,2.1,1.7
+AC Milan,Spezia,6,3,3,0,0.5,0.5,0.0,1.333,1.333
+AC Milan,Torino,10,4,4,2,0.4,0.4,0.2,1.6,1.5
+AC Milan,Udinese,10,5,3,2,0.5,0.3,0.2,1.8,1.3
+AC Milan,Venezia,4,4,0,0,1.0,0.0,0.0,2.75,0.0
+AS Roma,Atalanta,10,2,6,2,0.2,0.6,0.2,1.0,1.4
+AS Roma,Benevento,4,3,0,1,0.75,0.0,0.25,3.5,1.0
+AS Roma,Bologna,9,2,3,4,0.222,0.333,0.444,0.889,1.222
+AS Roma,Cagliari,10,7,2,1,0.7,0.2,0.1,1.9,0.8
+AS Roma,Como,4,2,2,0,0.5,0.5,0.0,1.0,1.25
+AS Roma,Cremonese,6,4,2,0,0.667,0.333,0.0,1.833,1.0
+AS Roma,Crotone,6,6,0,0,1.0,0.0,0.0,2.833,0.167
+AS Roma,Empoli,10,8,2,0,0.8,0.2,0.0,2.4,0.8
+AS Roma,Fiorentina,10,5,3,2,0.5,0.3,0.2,1.5,1.5
+AS Roma,Frosinone,6,6,0,0,1.0,0.0,0.0,2.833,0.5
+AS Roma,Genoa,10,6,2,2,0.6,0.2,0.2,1.4,0.9
+AS Roma,Hellas Verona,10,6,3,1,0.6,0.3,0.1,1.9,1.3
+AS Roma,Inter,10,2,8,0,0.2,0.8,0.0,0.8,2.0
+AS Roma,Juventus,10,1,4,5,0.1,0.4,0.5,1.1,1.4
+AS Roma,Lazio,10,4,4,2,0.4,0.4,0.2,1.0,0.7
+AS Roma,Lecce,10,8,0,2,0.8,0.0,0.2,2.0,0.5
+AS Roma,Monza,6,4,0,2,0.667,0.0,0.333,2.333,0.5
+AS Roma,Napoli,10,1,4,5,0.1,0.4,0.5,0.9,1.1
+AS Roma,Parma,10,8,2,0,0.8,0.2,0.0,1.9,0.7
+AS Roma,Salernitana,6,4,0,2,0.667,0.0,0.333,2.167,1.0
+AS Roma,Sampdoria,10,7,1,2,0.7,0.1,0.2,1.4,0.5
+AS Roma,Sassuolo,10,5,1,4,0.5,0.1,0.4,1.6,1.1
+AS Roma,Spezia,7,5,1,1,0.714,0.143,0.143,2.143,1.429
+AS Roma,Torino,10,6,2,2,0.6,0.2,0.2,1.6,0.8
+AS Roma,Udinese,10,7,2,1,0.7,0.2,0.1,1.7,0.9
+AS Roma,Venezia,4,2,1,1,0.5,0.25,0.25,1.5,1.25
+Atalanta,Benevento,4,4,0,0,1.0,0.0,0.0,2.5,0.25
+Atalanta,Bologna,10,4,4,2,0.4,0.4,0.2,0.9,0.8
+Atalanta,Cagliari,10,7,2,1,0.7,0.2,0.1,1.8,0.9
+Atalanta,Como,5,2,1,2,0.4,0.2,0.4,1.8,1.0
+Atalanta,Cremonese,5,3,0,2,0.6,0.0,0.4,2.0,0.8
+Atalanta,Crotone,6,5,0,1,0.833,0.0,0.167,2.833,0.833
+Atalanta,Empoli,10,7,2,1,0.7,0.2,0.1,2.3,0.8
+Atalanta,Fiorentina,10,4,5,1,0.4,0.5,0.1,1.5,1.3
+Atalanta,Frosinone,6,4,1,1,0.667,0.167,0.167,2.833,0.333
+Atalanta,Genoa,10,7,0,3,0.7,0.0,0.3,2.3,0.7
+Atalanta,Hellas Verona,10,7,2,1,0.7,0.2,0.1,2.3,1.0
+Atalanta,Inter,10,0,9,1,0.0,0.9,0.1,0.6,2.3
+Atalanta,Juventus,10,2,3,5,0.2,0.3,0.5,1.2,0.8
+Atalanta,Lazio,10,3,3,4,0.3,0.3,0.4,1.2,1.0
+Atalanta,Lecce,10,7,2,1,0.7,0.2,0.1,2.7,0.9
+Atalanta,Monza,6,6,0,0,1.0,0.0,0.0,3.0,0.5
+Atalanta,Napoli,10,4,6,0,0.4,0.6,0.0,1.7,1.8
+Atalanta,Parma,10,7,2,1,0.7,0.2,0.1,2.9,1.3
+Atalanta,Salernitana,6,4,1,1,0.667,0.167,0.167,2.667,1.0
+Atalanta,Sampdoria,10,7,2,1,0.7,0.2,0.1,1.8,0.6
+Atalanta,Sassuolo,10,5,4,1,0.5,0.4,0.1,1.5,1.2
+Atalanta,Spezia,7,5,0,2,0.714,0.0,0.286,3.0,1.429
+Atalanta,Torino,10,6,2,2,0.6,0.2,0.2,2.1,1.3
+Atalanta,Udinese,10,3,1,6,0.3,0.1,0.6,1.6,1.0
+Atalanta,Venezia,5,4,0,1,0.8,0.0,0.2,2.2,0.2
+Benevento,Bologna,4,1,2,1,0.25,0.5,0.25,0.5,1.25
+Benevento,Cagliari,6,1,5,0,0.167,0.833,0.0,0.833,1.833
+Benevento,Como,4,1,0,3,0.25,0.0,0.75,1.75,0.75
+Benevento,Cremonese,6,3,1,2,0.5,0.167,0.333,1.167,0.667
+Benevento,Crotone,10,5,1,4,0.5,0.1,0.4,1.7,1.3
+Benevento,Empoli,3,1,1,1,0.333,0.333,0.333,1.333,1.333
+Benevento,Fiorentina,5,1,4,0,0.2,0.8,0.0,0.6,2.0
+Benevento,Frosinone,10,5,4,1,0.5,0.4,0.1,1.4,1.6
+Benevento,Genoa,7,2,3,2,0.286,0.429,0.286,1.143,1.143
+Benevento,Hellas Verona,8,3,4,1,0.375,0.5,0.125,1.375,1.25
+Benevento,Inter,5,0,5,0,0.0,1.0,0.0,1.0,3.8
+Benevento,Juventus,4,1,2,1,0.25,0.5,0.25,1.25,1.75
+Benevento,Lazio,4,0,3,1,0.0,0.75,0.25,1.75,4.25
+Benevento,Lecce,4,0,0,4,0.0,0.0,1.0,1.25,1.25
+Benevento,Monza,3,1,2,0,0.333,0.667,0.0,2.0,2.667
+Benevento,Napoli,5,1,4,0,0.2,0.8,0.0,1.2,2.6
+Benevento,Parma,6,1,1,4,0.167,0.167,0.667,0.833,0.833
+Benevento,Salernitana,8,5,1,2,0.625,0.125,0.25,2.0,0.625
+Benevento,Sampdoria,4,2,1,1,0.5,0.25,0.25,2.0,1.75
+Benevento,Sassuolo,4,0,3,1,0.0,0.75,0.25,0.75,1.5
+Benevento,Spezia,9,5,3,1,0.556,0.333,0.111,1.556,1.444
+Benevento,Torino,4,0,2,2,0.0,0.5,0.5,0.75,1.75
+Benevento,Udinese,4,1,2,1,0.25,0.5,0.25,1.75,2.25
+Benevento,Venezia,6,4,1,1,0.667,0.167,0.167,2.0,0.833
+Bologna,Cagliari,10,7,3,0,0.7,0.3,0.0,1.6,0.9
+Bologna,Como,4,2,0,2,0.5,0.0,0.5,1.5,0.75
+Bologna,Cremonese,4,2,1,1,0.5,0.25,0.25,2.25,1.5
+Bologna,Crotone,7,5,2,0,0.714,0.286,0.0,1.571,0.857
+Bologna,Empoli,10,4,3,3,0.4,0.3,0.3,1.4,1.1
+Bologna,Fiorentina,9,4,4,1,0.444,0.444,0.111,1.444,1.333
+Bologna,Frosinone,6,2,2,2,0.333,0.333,0.333,0.5,1.0
+Bologna,Genoa,10,2,5,3,0.2,0.5,0.3,1.1,1.8
+Bologna,Hellas Verona,10,5,3,2,0.5,0.3,0.2,1.5,1.1
+Bologna,Inter,8,3,3,2,0.375,0.375,0.25,1.25,1.875
+Bologna,Juventus,10,0,4,6,0.0,0.4,0.6,1.0,1.9
+Bologna,Lazio,9,3,4,2,0.333,0.444,0.222,1.111,1.111
+Bologna,Lecce,10,7,0,3,0.7,0.0,0.3,2.1,0.9
+Bologna,Monza,7,4,1,2,0.571,0.143,0.286,1.571,0.571
+Bologna,Napoli,10,2,5,3,0.2,0.5,0.3,0.9,1.6
+Bologna,Parma,10,5,2,3,0.5,0.2,0.3,2.0,1.1
+Bologna,Salernitana,6,3,0,3,0.5,0.0,0.5,2.0,1.167
+Bologna,Sampdoria,10,8,1,1,0.8,0.1,0.1,2.0,1.1
+Bologna,Sassuolo,10,4,2,4,0.4,0.2,0.4,1.9,1.3
+Bologna,Spezia,6,4,0,2,0.667,0.0,0.333,2.167,1.0
+Bologna,Torino,10,5,2,3,0.5,0.2,0.3,1.2,0.7
+Bologna,Udinese,10,4,1,5,0.4,0.1,0.5,1.4,0.9
+Bologna,Venezia,4,2,2,0,0.5,0.5,0.0,1.75,1.25
+Cagliari,Como,8,2,3,3,0.25,0.375,0.375,1.125,1.375
+Cagliari,Cremonese,4,3,0,1,0.75,0.0,0.25,1.25,0.5
+Cagliari,Crotone,6,5,0,1,0.833,0.0,0.167,2.0,0.833
+Cagliari,Empoli,10,2,4,4,0.2,0.4,0.4,0.7,1.3
+Cagliari,Fiorentina,10,1,6,3,0.1,0.6,0.3,0.7,1.6
+Cagliari,Frosinone,7,3,1,3,0.429,0.143,0.429,1.857,1.429
+Cagliari,Genoa,10,1,4,5,0.1,0.4,0.5,1.0,1.7
+Cagliari,Hellas Verona,10,3,3,4,0.3,0.3,0.4,1.2,1.0
+Cagliari,Inter,10,0,8,2,0.0,0.8,0.2,0.6,2.4
+Cagliari,Juventus,10,1,7,2,0.1,0.7,0.2,0.8,1.9
+Cagliari,Lazio,10,0,8,2,0.0,0.8,0.2,0.5,1.8
+Cagliari,Lecce,10,3,3,4,0.3,0.3,0.4,1.3,1.1
+Cagliari,Monza,4,2,1,1,0.5,0.25,0.25,1.5,0.75
+Cagliari,Napoli,9,0,6,3,0.0,0.667,0.333,0.444,1.667
+Cagliari,Parma,10,5,1,4,0.5,0.1,0.4,1.7,1.2
+Cagliari,Salernitana,4,1,0,3,0.25,0.0,0.75,2.0,1.5
+Cagliari,Sampdoria,10,5,3,2,0.5,0.3,0.2,1.6,1.6
+Cagliari,Sassuolo,10,3,3,4,0.3,0.3,0.4,1.2,1.1
+Cagliari,Spezia,4,0,2,2,0.0,0.5,0.5,1.25,2.0
+Cagliari,Torino,10,5,3,2,0.5,0.3,0.2,1.6,1.4
+Cagliari,Udinese,9,1,4,4,0.111,0.444,0.444,0.667,1.778
+Cagliari,Venezia,7,2,2,3,0.286,0.286,0.429,1.143,1.143
+Como,Cremonese,7,0,5,2,0.0,0.714,0.286,1.143,2.0
+Como,Crotone,2,0,0,2,0.0,0.0,1.0,1.5,1.5
+Como,Empoli,2,0,1,1,0.0,0.5,0.5,0.5,1.0
+Como,Fiorentina,5,3,2,0,0.6,0.4,0.0,1.6,1.2
+Como,Frosinone,5,0,4,1,0.0,0.8,0.2,1.2,1.2
+Como,Genoa,5,1,0,4,0.2,0.0,0.8,1.2,1.0
+Como,Hellas Verona,3,2,0,1,0.667,0.0,0.333,2.333,1.333
+Como,Inter,5,0,4,1,0.0,0.8,0.2,0.6,2.4
+Como,Juventus,4,2,2,0,0.5,0.5,0.0,1.25,1.25
+Como,Lazio,4,2,1,1,0.5,0.25,0.25,1.75,1.5
+Como,Lecce,7,4,1,2,0.571,0.143,0.286,1.857,0.571
+Como,Monza,6,1,2,3,0.167,0.333,0.5,1.333,1.333
+Como,Napoli,3,1,1,1,0.333,0.333,0.333,1.0,1.333
+Como,Parma,9,1,3,5,0.111,0.333,0.556,0.889,1.333
+Como,Sampdoria,2,1,0,1,0.5,0.0,0.5,1.0,0.5
+Como,Sassuolo,2,2,0,0,1.0,0.0,0.0,2.5,0.0
+Como,Spezia,3,2,1,0,0.667,0.333,0.0,2.0,1.667
+Como,Torino,4,3,1,0,0.75,0.25,0.0,3.0,0.5
+Como,Udinese,4,2,1,1,0.5,0.25,0.25,1.25,0.5
+Como,Venezia,6,1,2,3,0.167,0.333,0.5,1.167,1.833
+Cremonese,Crotone,6,3,2,1,0.5,0.333,0.167,1.167,1.167
+Cremonese,Empoli,9,2,3,4,0.222,0.333,0.444,1.0,1.222
+Cremonese,Fiorentina,6,0,5,1,0.0,0.833,0.167,0.5,2.0
+Cremonese,Frosinone,10,4,2,4,0.4,0.2,0.4,1.5,0.7
+Cremonese,Genoa,3,1,0,2,0.333,0.0,0.667,0.667,0.0
+Cremonese,Hellas Verona,7,0,2,5,0.0,0.286,0.714,0.857,1.286
+Cremonese,Inter,4,0,4,0,0.0,1.0,0.0,0.75,2.75
+Cremonese,Juventus,4,0,4,0,0.0,1.0,0.0,0.25,2.5
+Cremonese,Lazio,4,0,3,1,0.0,0.75,0.25,0.5,2.75
+Cremonese,Lecce,10,3,5,2,0.3,0.5,0.2,1.3,1.3
+Cremonese,Monza,6,1,4,1,0.167,0.667,0.167,1.167,1.833
+Cremonese,Napoli,3,0,3,0,0.0,1.0,0.0,0.333,3.0
+Cremonese,Parma,8,4,2,2,0.5,0.25,0.25,1.25,0.75
+Cremonese,Salernitana,10,3,4,3,0.3,0.4,0.3,1.1,1.2
+Cremonese,Sampdoria,6,2,1,3,0.333,0.167,0.5,1.167,1.0
+Cremonese,Sassuolo,7,3,2,2,0.429,0.286,0.286,1.714,1.143
+Cremonese,Spezia,9,5,0,4,0.556,0.0,0.444,1.667,0.778
+Cremonese,Torino,6,1,3,2,0.167,0.5,0.333,1.0,1.667
+Cremonese,Udinese,4,0,2,2,0.0,0.5,0.5,0.5,1.75
+Cremonese,Venezia,10,2,4,4,0.2,0.4,0.4,0.6,0.9
+Crotone,Empoli,4,1,2,1,0.25,0.5,0.25,1.5,1.5
+Crotone,Fiorentina,6,1,3,2,0.167,0.5,0.333,0.667,1.167
+Crotone,Frosinone,4,3,1,0,0.75,0.25,0.0,1.5,0.75
+Crotone,Genoa,7,0,6,1,0.0,0.857,0.143,0.571,2.143
+Crotone,Hellas Verona,7,2,3,2,0.286,0.429,0.286,1.286,1.143
+Crotone,Inter,7,1,5,1,0.143,0.714,0.143,0.714,3.0
+Crotone,Juventus,6,0,4,2,0.0,0.667,0.333,0.333,2.167
+Crotone,Lazio,6,1,4,1,0.167,0.667,0.167,1.167,2.167
+Crotone,Lecce,4,0,3,1,0.0,0.75,0.25,0.5,2.25
+Crotone,Monza,2,0,1,1,0.0,0.5,0.5,0.5,1.0
+Crotone,Napoli,6,0,6,0,0.0,1.0,0.0,0.833,2.667
+Crotone,Parma,4,2,1,1,0.5,0.25,0.25,1.75,1.5
+Crotone,Salernitana,6,1,2,3,0.167,0.333,0.5,1.0,1.0
+Crotone,Sampdoria,7,2,4,1,0.286,0.571,0.143,1.286,2.143
+Crotone,Sassuolo,6,1,4,1,0.167,0.667,0.167,1.333,1.833
+Crotone,Spezia,6,2,4,0,0.333,0.667,0.0,1.5,2.0
+Crotone,Torino,6,1,2,3,0.167,0.333,0.5,1.333,1.833
+Crotone,Udinese,7,2,4,1,0.286,0.571,0.143,0.571,1.714
+Crotone,Venezia,4,3,0,1,0.75,0.0,0.25,2.75,1.25
+Empoli,Fiorentina,9,3,2,4,0.333,0.222,0.444,0.889,0.667
+Empoli,Frosinone,10,4,2,4,0.4,0.2,0.4,1.6,1.4
+Empoli,Genoa,10,0,5,5,0.0,0.5,0.5,0.8,1.6
+Empoli,Hellas Verona,10,3,4,3,0.3,0.4,0.3,1.5,1.4
+Empoli,Inter,9,1,8,0,0.111,0.889,0.0,0.556,2.222
+Empoli,Juventus,9,2,5,2,0.222,0.556,0.222,1.0,1.778
+Empoli,Lazio,10,0,8,2,0.0,0.8,0.2,0.7,1.9
+Empoli,Lecce,8,2,2,4,0.25,0.25,0.5,1.125,1.25
+Empoli,Monza,9,3,2,4,0.333,0.222,0.444,1.111,0.778
+Empoli,Napoli,10,5,5,0,0.5,0.5,0.0,1.0,1.4
+Empoli,Parma,8,4,1,3,0.5,0.125,0.375,2.0,1.125
+Empoli,Salernitana,10,6,1,3,0.6,0.1,0.3,2.3,1.2
+Empoli,Sampdoria,10,2,5,3,0.2,0.5,0.3,0.7,1.5
+Empoli,Sassuolo,10,5,4,1,0.5,0.4,0.1,1.7,1.8
+Empoli,Spezia,10,1,2,7,0.1,0.2,0.7,0.9,0.9
+Empoli,Torino,10,3,4,3,0.3,0.4,0.3,1.5,1.5
+Empoli,Udinese,10,1,5,4,0.1,0.5,0.4,0.9,1.6
+Empoli,Venezia,10,2,2,6,0.2,0.2,0.6,1.3,1.3
+Fiorentina,Frosinone,6,2,1,3,0.333,0.167,0.5,1.833,0.833
+Fiorentina,Genoa,10,5,0,5,0.5,0.0,0.5,2.0,0.8
+Fiorentina,Hellas Verona,10,5,3,2,0.5,0.3,0.2,1.4,0.8
+Fiorentina,Inter,10,2,6,2,0.2,0.6,0.2,1.1,1.8
+Fiorentina,Juventus,10,2,5,3,0.2,0.5,0.3,0.9,1.0
+Fiorentina,Lazio,10,4,4,2,0.4,0.4,0.2,1.0,1.5
+Fiorentina,Lecce,10,5,3,2,0.5,0.3,0.2,1.7,0.9
+Fiorentina,Monza,7,3,2,2,0.429,0.286,0.286,1.714,1.429
+Fiorentina,Napoli,10,2,6,2,0.2,0.6,0.2,1.1,1.9
+Fiorentina,Parma,9,1,1,7,0.111,0.111,0.778,0.889,0.889
+Fiorentina,Salernitana,6,4,1,1,0.667,0.167,0.167,2.5,1.0
+Fiorentina,Sampdoria,10,6,3,1,0.6,0.3,0.1,2.4,1.4
+Fiorentina,Sassuolo,10,3,5,2,0.3,0.5,0.2,1.7,1.8
+Fiorentina,Spezia,6,4,0,2,0.667,0.0,0.333,2.167,0.833
+Fiorentina,Torino,10,3,2,5,0.3,0.2,0.5,0.8,1.0
+Fiorentina,Udinese,10,5,4,1,0.5,0.4,0.1,1.6,1.5
+Fiorentina,Venezia,4,1,2,1,0.25,0.5,0.25,0.5,0.75
+Frosinone,Genoa,8,2,3,3,0.25,0.375,0.375,1.125,1.625
+Frosinone,Hellas Verona,6,4,1,1,0.667,0.167,0.167,1.5,1.167
+Frosinone,Inter,6,0,6,0,0.0,1.0,0.0,0.167,3.0
+Frosinone,Juventus,7,0,6,1,0.0,0.857,0.143,0.571,2.429
+Frosinone,Lazio,7,0,6,1,0.0,0.857,0.143,0.429,1.714
+Frosinone,Lecce,6,0,3,3,0.0,0.5,0.5,0.667,1.5
+Frosinone,Monza,10,3,5,2,0.3,0.5,0.2,1.6,1.7
+Frosinone,Napoli,7,1,5,1,0.143,0.714,0.143,1.143,2.857
+Frosinone,Parma,9,3,4,2,0.333,0.444,0.222,1.444,1.667
+Frosinone,Salernitana,10,3,1,6,0.3,0.1,0.6,1.0,0.5
+Frosinone,Sampdoria,8,4,2,2,0.5,0.25,0.25,1.5,1.25
+Frosinone,Sassuolo,8,2,4,2,0.25,0.5,0.25,1.25,1.5
+Frosinone,Spezia,10,4,3,3,0.4,0.3,0.3,1.2,1.1
+Frosinone,Torino,6,0,4,2,0.0,0.667,0.333,1.0,1.833
+Frosinone,Udinese,7,1,4,2,0.143,0.571,0.286,0.857,1.286
+Frosinone,Venezia,9,5,3,1,0.556,0.333,0.111,1.556,1.111
+Genoa,Hellas Verona,10,4,2,4,0.4,0.2,0.4,1.2,1.0
+Genoa,Inter,10,0,7,3,0.0,0.7,0.3,0.5,1.9
+Genoa,Juventus,9,1,6,2,0.111,0.667,0.222,0.444,1.556
+Genoa,Lazio,10,2,8,0,0.2,0.8,0.0,0.9,2.1
+Genoa,Lecce,10,5,1,4,0.5,0.1,0.4,1.7,1.0
+Genoa,Monza,4,2,2,0,0.5,0.5,0.0,1.25,1.0
+Genoa,Napoli,10,1,6,3,0.1,0.6,0.3,1.2,2.4
+Genoa,Parma,10,3,4,3,0.3,0.4,0.3,1.0,1.7
+Genoa,Salernitana,5,3,1,1,0.6,0.2,0.2,1.0,0.6
+Genoa,Sampdoria,9,2,4,3,0.222,0.444,0.333,1.0,1.333
+Genoa,Sassuolo,10,5,3,2,0.5,0.3,0.2,1.5,1.7
+Genoa,Spezia,4,2,1,1,0.5,0.25,0.25,1.25,0.75
+Genoa,Torino,10,2,4,4,0.2,0.4,0.4,0.9,0.9
+Genoa,Udinese,10,4,2,4,0.4,0.2,0.4,1.0,0.7
+Genoa,Venezia,8,4,2,2,0.5,0.25,0.25,1.25,1.125
+Hellas Verona,Inter,10,0,9,1,0.0,0.9,0.1,0.5,2.5
+Hellas Verona,Juventus,10,1,6,3,0.1,0.6,0.3,0.6,1.5
+Hellas Verona,Lazio,10,1,6,3,0.1,0.6,0.3,1.0,1.9
+Hellas Verona,Lecce,10,5,2,3,0.5,0.2,0.3,1.2,0.6
+Hellas Verona,Monza,6,1,3,2,0.167,0.5,0.333,0.5,1.5
+Hellas Verona,Napoli,10,1,6,3,0.1,0.6,0.3,1.2,1.9
+Hellas Verona,Parma,10,5,3,2,0.5,0.3,0.2,1.6,1.3
+Hellas Verona,Salernitana,10,4,4,2,0.4,0.4,0.2,1.1,1.0
+Hellas Verona,Sampdoria,10,2,7,1,0.2,0.7,0.1,1.0,1.8
+Hellas Verona,Sassuolo,10,3,7,0,0.3,0.7,0.0,1.3,2.0
+Hellas Verona,Spezia,10,6,2,2,0.6,0.2,0.2,1.6,0.8
+Hellas Verona,Torino,10,0,7,3,0.0,0.7,0.3,0.6,1.5
+Hellas Verona,Udinese,10,3,2,5,0.3,0.2,0.5,1.4,1.1
+Hellas Verona,Venezia,6,4,0,2,0.667,0.0,0.333,2.0,1.167
+Inter,Juventus,10,3,4,3,0.3,0.4,0.3,1.4,1.6
+Inter,Lazio,10,7,1,2,0.7,0.1,0.2,2.4,0.8
+Inter,Lecce,10,9,0,1,0.9,0.0,0.1,2.4,0.2
+Inter,Monza,6,3,1,2,0.5,0.167,0.333,2.167,1.167
+Inter,Napoli,10,3,2,5,0.3,0.2,0.5,1.3,1.2
+Inter,Parma,9,6,0,3,0.667,0.0,0.333,2.0,1.0
+Inter,Salernitana,6,5,0,1,0.833,0.0,0.167,3.5,0.167
+Inter,Sampdoria,10,7,1,2,0.7,0.1,0.2,2.2,0.8
+Inter,Sassuolo,10,7,3,0,0.7,0.3,0.0,1.9,1.1
+Inter,Spezia,6,4,1,1,0.667,0.167,0.167,2.0,0.833
+Inter,Torino,10,9,0,1,0.9,0.0,0.1,2.1,0.4
+Inter,Udinese,10,8,2,0,0.8,0.2,0.0,2.1,1.1
+Inter,Venezia,5,5,0,0,1.0,0.0,0.0,2.2,0.4
+Juventus,Lazio,10,4,4,2,0.4,0.4,0.2,1.2,1.0
+Juventus,Lecce,10,6,0,4,0.6,0.0,0.4,1.7,0.6
+Juventus,Monza,8,6,2,0,0.75,0.25,0.0,1.5,0.875
+Juventus,Napoli,10,2,6,2,0.2,0.6,0.2,1.0,1.5
+Juventus,Parma,10,7,1,2,0.7,0.1,0.2,2.3,1.0
+Juventus,Salernitana,7,5,0,2,0.714,0.0,0.286,2.571,0.714
+Juventus,Sampdoria,10,8,1,1,0.8,0.1,0.1,2.3,0.9
+Juventus,Sassuolo,10,6,3,1,0.6,0.3,0.1,2.0,1.1
+Juventus,Spezia,6,6,0,0,1.0,0.0,0.0,2.5,0.5
+Juventus,Torino,10,5,0,5,0.5,0.0,0.5,1.4,0.6
+Juventus,Udinese,10,9,1,0,0.9,0.1,0.0,1.7,0.2
+Juventus,Venezia,4,2,0,2,0.5,0.0,0.5,2.0,1.5
+Lazio,Lecce,10,4,4,2,0.4,0.4,0.2,1.4,1.2
+Lazio,Monza,6,4,0,2,0.667,0.0,0.333,2.0,0.667
+Lazio,Napoli,10,4,4,2,0.4,0.4,0.2,1.1,1.4
+Lazio,Parma,10,7,1,2,0.7,0.1,0.2,1.7,0.8
+Lazio,Salernitana,6,4,2,0,0.667,0.333,0.0,2.333,1.0
+Lazio,Sampdoria,10,7,1,2,0.7,0.1,0.2,2.0,0.9
+Lazio,Sassuolo,10,5,3,2,0.5,0.3,0.2,1.3,0.9
+Lazio,Spezia,6,6,0,0,1.0,0.0,0.0,3.5,1.0
+Lazio,Torino,10,3,2,5,0.3,0.2,0.5,1.3,1.1
+Lazio,Udinese,9,2,2,5,0.222,0.222,0.556,1.333,1.333
+Lazio,Venezia,4,3,0,1,0.75,0.0,0.25,1.75,0.5
+Lecce,Monza,10,4,1,5,0.4,0.1,0.5,1.0,0.5
+Lecce,Napoli,10,1,7,2,0.1,0.7,0.2,0.7,1.8
+Lecce,Parma,10,4,4,2,0.4,0.4,0.2,1.9,1.5
+Lecce,Salernitana,9,6,1,2,0.667,0.111,0.222,1.889,0.778
+Lecce,Sampdoria,6,2,2,2,0.333,0.333,0.333,1.5,1.333
+Lecce,Sassuolo,8,1,4,3,0.125,0.5,0.375,1.0,1.375
+Lecce,Spezia,6,3,0,3,0.5,0.0,0.5,1.167,0.5
+Lecce,Torino,9,3,5,1,0.333,0.556,0.111,0.778,0.889
+Lecce,Udinese,10,3,5,2,0.3,0.5,0.2,0.9,1.3
+Lecce,Venezia,8,3,1,4,0.375,0.125,0.5,1.375,1.125
+Monza,Napoli,6,1,4,1,0.167,0.667,0.167,0.667,1.833
+Monza,Parma,4,0,1,3,0.0,0.25,0.75,0.75,1.0
+Monza,Salernitana,6,5,1,0,0.833,0.167,0.0,2.333,0.667
+Monza,Sampdoria,3,2,0,1,0.667,0.0,0.333,2.0,0.667
+Monza,Sassuolo,5,3,0,2,0.6,0.0,0.4,1.4,0.8
+Monza,Spezia,4,3,1,0,0.75,0.25,0.0,1.75,1.0
+Monza,Torino,7,0,4,3,0.0,0.571,0.429,0.714,1.714
+Monza,Udinese,7,2,2,3,0.286,0.286,0.429,1.429,1.429
+Monza,Venezia,6,1,3,2,0.167,0.5,0.333,1.0,1.667
+Napoli,Parma,10,5,2,3,0.5,0.2,0.3,1.6,0.6
+Napoli,Salernitana,6,5,0,1,0.833,0.0,0.167,2.0,0.5
+Napoli,Sampdoria,10,9,1,0,0.9,0.1,0.0,2.2,0.6
+Napoli,Sassuolo,10,7,1,2,0.7,0.1,0.2,2.8,0.9
+Napoli,Spezia,8,6,2,0,0.75,0.25,0.0,2.375,0.875
+Napoli,Torino,10,7,2,1,0.7,0.2,0.1,1.5,0.7
+Napoli,Udinese,10,6,1,3,0.6,0.1,0.3,2.4,1.0
+Napoli,Venezia,4,3,0,1,0.75,0.0,0.25,1.25,0.0
+Parma,Salernitana,3,2,0,1,0.667,0.0,0.333,1.667,0.667
+Parma,Sampdoria,9,2,3,4,0.222,0.333,0.444,1.333,1.556
+Parma,Sassuolo,10,4,3,3,0.4,0.3,0.3,0.9,1.3
+Parma,Spezia,6,3,0,3,0.5,0.0,0.5,1.5,0.667
+Parma,Torino,10,3,3,4,0.3,0.3,0.4,1.1,1.5
+Parma,Udinese,10,4,4,2,0.4,0.4,0.2,1.6,1.5
+Parma,Venezia,10,5,1,4,0.5,0.1,0.4,1.8,1.3
+Salernitana,Sampdoria,9,4,4,1,0.444,0.444,0.111,1.444,1.0
+Salernitana,Sassuolo,8,1,4,3,0.125,0.5,0.375,1.25,2.25
+Salernitana,Spezia,9,1,6,2,0.111,0.667,0.222,0.889,1.667
+Salernitana,Torino,6,0,3,3,0.0,0.5,0.5,0.333,1.667
+Salernitana,Udinese,7,2,2,3,0.286,0.286,0.429,1.0,1.571
+Salernitana,Venezia,10,6,2,2,0.6,0.2,0.2,1.4,0.9
+Sampdoria,Sassuolo,10,2,4,4,0.2,0.4,0.4,1.2,1.6
+Sampdoria,Spezia,9,2,4,3,0.222,0.444,0.333,0.556,0.889
+Sampdoria,Torino,10,4,5,1,0.4,0.5,0.1,1.1,1.5
+Sampdoria,Udinese,10,5,4,1,0.5,0.4,0.1,1.6,1.2
+Sampdoria,Venezia,6,1,3,2,0.167,0.5,0.333,1.333,1.833
+Sassuolo,Spezia,9,3,3,3,0.333,0.333,0.333,1.889,1.444
+Sassuolo,Torino,10,2,4,4,0.2,0.4,0.4,1.2,1.4
+Sassuolo,Udinese,10,2,3,5,0.2,0.3,0.5,1.4,1.6
+Sassuolo,Venezia,2,2,0,0,1.0,0.0,0.0,3.5,1.0
+Spezia,Torino,6,3,2,1,0.5,0.333,0.167,1.167,1.167
+Spezia,Udinese,7,3,2,2,0.429,0.286,0.286,1.571,1.286
+Spezia,Venezia,9,3,4,2,0.333,0.444,0.222,0.667,0.889
+Torino,Udinese,10,6,2,2,0.6,0.2,0.2,1.4,0.9
+Torino,Venezia,4,1,1,2,0.25,0.25,0.5,1.0,1.0
+Udinese,Venezia,4,3,1,0,0.75,0.25,0.0,2.5,1.5

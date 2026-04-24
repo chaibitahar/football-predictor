@@ -1,0 +1,425 @@
+team_a,team_b,matches_played,wins_a,wins_b,draws,win_rate_a,win_rate_b,draw_rate,goals_avg_a,goals_avg_b
+1. FC Heidenheim,1. FC Köln,5,0,1,4,0.0,0.2,0.8,1.4,1.6
+1. FC Heidenheim,1899 Hoffenheim,8,0,4,4,0.0,0.5,0.5,1.0,1.75
+1. FC Heidenheim,Arminia Bielefeld,10,0,2,8,0.0,0.2,0.8,1.1,1.3
+1. FC Heidenheim,Bayer Leverkusen,7,0,5,2,0.0,0.714,0.286,1.286,3.143
+1. FC Heidenheim,Bayern Munich,6,0,2,4,0.0,0.333,0.667,1.667,4.0
+1. FC Heidenheim,Bayern Munich,6,0,3,3,0.0,0.5,0.5,1.667,4.0
+1. FC Heidenheim,Borussia Dortmund,6,0,4,2,0.0,0.667,0.333,1.167,2.167
+1. FC Heidenheim,Borussia Monchengladbach,7,0,2,5,0.0,0.286,0.714,1.0,2.429
+1. FC Heidenheim,Borussia Monchengladbach,7,0,3,4,0.0,0.429,0.571,1.0,2.429
+1. FC Heidenheim,Eintracht Frankfurt,6,0,5,1,0.0,0.833,0.167,0.5,2.0
+1. FC Heidenheim,FC Augsburg,7,2,5,0,0.286,0.714,0.0,1.714,1.286
+1. FC Heidenheim,FC Schalke 04,2,0,1,1,0.0,0.5,0.5,0.0,2.0
+1. FC Heidenheim,FC St. Pauli,10,1,7,2,0.1,0.7,0.2,1.4,1.4
+1. FC Heidenheim,FSV Mainz 05,5,1,2,2,0.2,0.4,0.4,1.0,1.0
+1. FC Heidenheim,Hamburger SV,10,0,6,4,0.0,0.6,0.4,0.7,1.8
+1. FC Heidenheim,Hertha Berlin,2,0,1,1,0.0,0.5,0.5,2.0,2.0
+1. FC Heidenheim,Holstein Kiel,10,1,2,7,0.1,0.2,0.7,0.9,1.7
+1. FC Heidenheim,RB Leipzig,10,0,6,4,0.0,0.6,0.4,0.8,1.7
+1. FC Heidenheim,SC Freiburg,7,1,4,2,0.143,0.571,0.286,1.0,1.714
+1. FC Heidenheim,SV Darmstadt 98,10,0,3,7,0.0,0.3,0.7,0.9,2.2
+1. FC Heidenheim,SV Elversberg,4,1,0,3,0.25,0.0,0.75,1.25,1.25
+1. FC Heidenheim,SpVgg Greuther Furth,10,0,2,8,0.0,0.2,0.8,0.6,0.7
+1. FC Heidenheim,Union Berlin,10,4,1,5,0.4,0.1,0.5,1.5,1.1
+1. FC Heidenheim,VfB Stuttgart,10,1,5,4,0.1,0.5,0.4,1.2,2.0
+1. FC Heidenheim,VfL Bochum,10,0,1,9,0.0,0.1,0.9,0.8,1.5
+1. FC Heidenheim,VfL Wolfsburg,8,1,5,2,0.125,0.625,0.25,0.875,1.75
+1. FC Heidenheim,VfL Bochum,10,0,5,5,0.0,0.5,0.5,0.8,1.5
+1. FC Heidenheim,Werder Bremen,10,0,3,7,0.0,0.3,0.7,1.3,2.3
+1. FC Köln,1899 Hoffenheim,10,2,5,3,0.2,0.5,0.3,1.1,2.0
+1. FC Köln,Arminia Bielefeld,8,6,1,1,0.75,0.125,0.125,2.25,0.75
+1. FC Köln,Bayer Leverkusen,9,2,6,1,0.222,0.667,0.111,0.667,2.111
+1. FC Köln,Bayern Munich,10,1,6,3,0.1,0.6,0.3,1.0,2.7
+1. FC Köln,Bayern Munich,10,1,2,7,0.1,0.2,0.7,1.0,2.7
+1. FC Köln,Borussia Dortmund,10,2,6,2,0.2,0.6,0.2,1.0,2.2
+1. FC Köln,Borussia Monchengladbach,10,4,2,4,0.4,0.2,0.4,2.2,2.1
+1. FC Köln,Borussia Monchengladbach,10,4,1,5,0.4,0.1,0.5,2.2,2.1
+1. FC Köln,Eintracht Frankfurt,10,3,2,5,0.3,0.2,0.5,1.5,1.2
+1. FC Köln,FC Augsburg,10,4,3,3,0.4,0.3,0.3,1.6,1.4
+1. FC Köln,1. FC Heidenheim,5,1,1,3,0.2,0.2,0.6,1.4,1.6
+1. FC Köln,FC Schalke 04,9,6,0,3,0.667,0.0,0.333,1.778,0.667
+1. FC Köln,FC St. Pauli,9,6,1,2,0.667,0.111,0.222,2.111,0.889
+1. FC Köln,FSV Mainz 05,10,4,2,4,0.4,0.2,0.4,1.2,1.4
+1. FC Köln,Hamburger SV,9,3,4,2,0.333,0.444,0.222,1.556,1.111
+1. FC Köln,Hertha Berlin,9,5,1,3,0.556,0.111,0.333,1.889,0.778
+1. FC Köln,Holstein Kiel,5,3,1,1,0.6,0.2,0.2,2.6,0.6
+1. FC Köln,RB Leipzig,10,1,5,4,0.1,0.5,0.4,0.9,2.3
+1. FC Köln,SC Freiburg,10,2,6,2,0.2,0.6,0.2,0.8,1.8
+1. FC Köln,SV Darmstadt 98,10,6,3,1,0.6,0.3,0.1,2.0,1.2
+1. FC Köln,SV Elversberg,3,2,0,1,0.667,0.0,0.333,1.667,1.0
+1. FC Köln,SpVgg Greuther Furth,8,4,0,4,0.5,0.0,0.5,1.875,0.5
+1. FC Köln,Union Berlin,10,2,6,2,0.2,0.6,0.2,0.9,1.4
+1. FC Köln,VfB Stuttgart,10,2,6,2,0.2,0.6,0.2,0.9,1.7
+1. FC Köln,VfL Bochum,10,5,0,5,0.5,0.0,0.5,1.7,1.2
+1. FC Köln,VfL Wolfsburg,10,3,4,3,0.3,0.4,0.3,1.5,1.6
+1. FC Köln,VfL Bochum,10,5,2,3,0.5,0.2,0.3,1.7,1.2
+1. FC Köln,Werder Bremen,10,3,3,4,0.3,0.3,0.4,1.7,1.5
+1899 Hoffenheim,Arminia Bielefeld,4,1,0,3,0.25,0.0,0.75,0.75,0.25
+1899 Hoffenheim,Bayer Leverkusen,10,3,6,1,0.3,0.6,0.1,1.6,2.2
+1899 Hoffenheim,Bayern Munich,10,1,3,6,0.1,0.3,0.6,0.8,3.1
+1899 Hoffenheim,Bayern Munich,10,1,4,5,0.1,0.4,0.5,0.8,3.1
+1899 Hoffenheim,Borussia Dortmund,10,1,8,1,0.1,0.8,0.1,1.1,2.0
+1899 Hoffenheim,Borussia Monchengladbach,10,3,4,3,0.3,0.4,0.3,2.2,2.7
+1899 Hoffenheim,Borussia Monchengladbach,10,3,1,6,0.3,0.1,0.6,2.2,2.7
+1899 Hoffenheim,Eintracht Frankfurt,10,3,5,2,0.3,0.5,0.2,1.9,2.4
+1899 Hoffenheim,FC Augsburg,10,4,2,4,0.4,0.2,0.4,1.4,0.8
+1899 Hoffenheim,1. FC Heidenheim,8,4,1,3,0.5,0.125,0.375,1.75,1.0
+1899 Hoffenheim,FC Schalke 04,10,6,2,2,0.6,0.2,0.2,2.4,1.3
+1899 Hoffenheim,FC St. Pauli,6,2,3,1,0.333,0.5,0.167,1.0,1.0
+1899 Hoffenheim,FSV Mainz 05,9,2,4,3,0.222,0.444,0.333,1.333,1.556
+1899 Hoffenheim,Hamburger SV,10,5,3,2,0.5,0.3,0.2,1.9,1.1
+1899 Hoffenheim,Hertha Berlin,10,6,2,2,0.6,0.2,0.2,1.9,1.4
+1899 Hoffenheim,Holstein Kiel,3,3,0,0,1.0,0.0,0.0,3.667,1.333
+1899 Hoffenheim,RB Leipzig,10,2,7,1,0.2,0.7,0.1,1.2,2.6
+1899 Hoffenheim,SC Freiburg,10,1,6,3,0.1,0.6,0.3,1.5,2.0
+1899 Hoffenheim,SV Darmstadt 98,6,2,1,3,0.333,0.167,0.5,2.0,1.0
+1899 Hoffenheim,SV Elversberg,5,3,2,0,0.6,0.4,0.0,2.8,2.0
+1899 Hoffenheim,SpVgg Greuther Furth,7,3,2,2,0.429,0.286,0.286,2.429,1.714
+1899 Hoffenheim,Union Berlin,10,4,5,1,0.4,0.5,0.1,1.8,1.9
+1899 Hoffenheim,VfB Stuttgart,10,2,3,5,0.2,0.3,0.5,1.1,1.6
+1899 Hoffenheim,VfL Bochum,8,4,0,4,0.5,0.0,0.5,1.875,2.0
+1899 Hoffenheim,VfL Wolfsburg,10,2,5,3,0.2,0.5,0.3,1.6,2.0
+1899 Hoffenheim,VfL Bochum,8,4,4,0,0.5,0.5,0.0,1.875,2.0
+1899 Hoffenheim,Werder Bremen,10,7,2,1,0.7,0.2,0.1,2.4,1.2
+Arminia Bielefeld,Bayer Leverkusen,6,2,4,0,0.333,0.667,0.0,0.833,2.167
+Arminia Bielefeld,Bayern Munich,4,0,3,1,0.0,0.75,0.25,1.0,2.75
+Arminia Bielefeld,Bayern Munich,4,0,0,4,0.0,0.0,1.0,1.0,2.75
+Arminia Bielefeld,Borussia Dortmund,4,0,4,0,0.0,1.0,0.0,0.25,2.25
+Arminia Bielefeld,Borussia Monchengladbach,5,0,4,1,0.0,0.8,0.2,0.4,2.8
+Arminia Bielefeld,Borussia Monchengladbach,5,0,0,5,0.0,0.0,1.0,0.4,2.8
+Arminia Bielefeld,Eintracht Frankfurt,5,1,2,2,0.2,0.4,0.4,1.0,1.6
+Arminia Bielefeld,FC Augsburg,4,0,2,2,0.0,0.5,0.5,0.25,0.75
+Arminia Bielefeld,1. FC Heidenheim,10,2,2,6,0.2,0.2,0.6,1.3,1.1
+Arminia Bielefeld,FC Schalke 04,5,2,3,0,0.4,0.6,0.0,1.0,1.2
+Arminia Bielefeld,FC St. Pauli,10,2,5,3,0.2,0.5,0.3,1.3,1.3
+Arminia Bielefeld,FSV Mainz 05,4,1,2,1,0.25,0.5,0.25,1.0,2.0
+Arminia Bielefeld,Hamburger SV,6,1,3,2,0.167,0.5,0.333,0.667,1.333
+Arminia Bielefeld,Hertha Berlin,6,1,2,3,0.167,0.333,0.5,0.5,1.0
+Arminia Bielefeld,Holstein Kiel,9,8,0,1,0.889,0.0,0.111,2.222,1.111
+Arminia Bielefeld,RB Leipzig,6,1,3,2,0.167,0.5,0.333,0.833,1.0
+Arminia Bielefeld,SC Freiburg,7,2,2,3,0.286,0.286,0.429,1.286,1.571
+Arminia Bielefeld,SV Darmstadt 98,10,7,1,2,0.7,0.1,0.2,2.0,1.1
+Arminia Bielefeld,SV Elversberg,2,1,1,0,0.5,0.5,0.0,1.5,1.5
+Arminia Bielefeld,SpVgg Greuther Furth,10,1,2,7,0.1,0.2,0.7,1.6,1.9
+Arminia Bielefeld,Union Berlin,9,2,3,4,0.222,0.333,0.444,0.667,1.222
+Arminia Bielefeld,VfB Stuttgart,10,3,5,2,0.3,0.5,0.2,1.2,2.0
+Arminia Bielefeld,VfL Bochum,9,5,1,3,0.556,0.111,0.333,1.556,0.889
+Arminia Bielefeld,VfL Wolfsburg,5,0,4,1,0.0,0.8,0.2,0.6,3.0
+Arminia Bielefeld,VfL Bochum,9,5,2,2,0.556,0.222,0.222,1.556,0.889
+Arminia Bielefeld,Werder Bremen,5,3,2,0,0.6,0.4,0.0,1.2,1.0
+Bayer Leverkusen,Bayern Munich,10,3,0,7,0.3,0.0,0.7,1.0,1.3
+Bayer Leverkusen,Bayern Munich,10,3,3,4,0.3,0.3,0.4,1.0,1.3
+Bayer Leverkusen,Borussia Dortmund,10,4,4,2,0.4,0.4,0.2,1.5,1.5
+Bayer Leverkusen,Borussia Monchengladbach,10,6,0,4,0.6,0.0,0.4,2.2,1.0
+Bayer Leverkusen,Borussia Monchengladbach,10,6,0,4,0.6,0.0,0.4,2.2,1.0
+Bayer Leverkusen,Eintracht Frankfurt,10,8,2,0,0.8,0.2,0.0,2.8,1.6
+Bayer Leverkusen,FC Augsburg,10,6,3,1,0.6,0.3,0.1,1.8,0.9
+Bayer Leverkusen,1. FC Heidenheim,7,5,1,1,0.714,0.143,0.143,3.143,1.286
+Bayer Leverkusen,FC Schalke 04,10,6,1,3,0.6,0.1,0.3,1.9,0.8
+Bayer Leverkusen,FC St. Pauli,7,6,0,1,0.857,0.0,0.143,2.143,0.571
+Bayer Leverkusen,FSV Mainz 05,10,6,2,2,0.6,0.2,0.2,2.1,1.3
+Bayer Leverkusen,Hamburger SV,10,6,3,1,0.6,0.3,0.1,1.5,0.6
+Bayer Leverkusen,Hertha Berlin,10,4,3,3,0.4,0.3,0.3,1.7,1.3
+Bayer Leverkusen,Holstein Kiel,2,1,0,1,0.5,0.0,0.5,2.0,1.0
+Bayer Leverkusen,RB Leipzig,10,5,4,1,0.5,0.4,0.1,1.8,1.5
+Bayer Leverkusen,SC Freiburg,10,5,2,3,0.5,0.2,0.3,2.3,1.6
+Bayer Leverkusen,SV Darmstadt 98,6,5,1,0,0.833,0.167,0.0,2.333,0.833
+Bayer Leverkusen,SV Elversberg,2,1,1,0,0.5,0.5,0.0,3.0,2.0
+Bayer Leverkusen,SpVgg Greuther Furth,4,3,0,1,0.75,0.0,0.25,3.25,0.5
+Bayer Leverkusen,Union Berlin,10,5,1,4,0.5,0.1,0.4,1.7,0.5
+Bayer Leverkusen,VfB Stuttgart,9,4,1,4,0.444,0.111,0.444,2.0,1.667
+Bayer Leverkusen,VfL Bochum,9,6,0,3,0.667,0.0,0.333,2.0,0.556
+Bayer Leverkusen,VfL Wolfsburg,10,6,1,3,0.6,0.1,0.3,2.1,1.2
+Bayer Leverkusen,VfL Bochum,9,6,1,2,0.667,0.111,0.222,2.0,0.556
+Bayer Leverkusen,Werder Bremen,10,4,1,5,0.4,0.1,0.5,1.9,1.1
+Bayern Munich,Borussia Dortmund,10,4,1,5,0.4,0.1,0.5,2.3,1.6
+Bayern Munich,Borussia Monchengladbach,10,2,3,5,0.2,0.3,0.5,1.4,1.9
+Bayern Munich,Borussia Monchengladbach,10,2,0,8,0.2,0.0,0.8,1.4,1.9
+Bayern Munich,Eintracht Frankfurt,10,3,2,5,0.3,0.2,0.5,2.0,2.0
+Bayern Munich,FC Augsburg,10,5,2,3,0.5,0.2,0.3,2.5,1.6
+Bayern Munich,1. FC Heidenheim,6,2,1,3,0.333,0.167,0.5,3.5,2.167
+Bayern Munich,FC Schalke 04,10,10,0,0,1.0,0.0,0.0,3.6,0.2
+Bayern Munich,FC St. Pauli,6,2,0,4,0.333,0.0,0.667,3.333,1.167
+Bayern Munich,FSV Mainz 05,10,4,3,3,0.4,0.3,0.3,3.0,1.7
+Bayern Munich,Hamburger SV,10,8,0,2,0.8,0.0,0.2,3.6,0.9
+Bayern Munich,Hertha Berlin,9,8,0,1,0.889,0.0,0.111,2.889,0.889
+Bayern Munich,Holstein Kiel,2,0,0,2,0.0,0.0,1.0,4.5,2.5
+Bayern Munich,RB Leipzig,10,1,2,7,0.1,0.2,0.7,1.5,2.7
+Bayern Munich,SC Freiburg,10,4,1,5,0.4,0.1,0.5,2.3,1.6
+Bayern Munich,SV Darmstadt 98,7,7,0,0,1.0,0.0,0.0,3.143,0.429
+Bayern Munich,SpVgg Greuther Furth,4,4,0,0,1.0,0.0,0.0,3.0,0.5
+Bayern Munich,Union Berlin,10,4,0,6,0.4,0.0,0.6,2.0,1.4
+Bayern Munich,VfB Stuttgart,10,3,1,6,0.3,0.1,0.6,2.5,1.4
+Bayern Munich,VfL Bochum,10,6,1,3,0.6,0.1,0.3,4.1,1.0
+Bayern Munich,VfL Wolfsburg,10,6,0,4,0.6,0.0,0.4,2.5,2.0
+Bayern Munich,VfL Bochum,10,6,2,2,0.6,0.2,0.2,4.1,1.0
+Bayern Munich,Werder Bremen,10,4,1,5,0.4,0.1,0.5,2.4,1.2
+Bayern Munich,Borussia Dortmund,10,2,1,7,0.2,0.1,0.7,2.2,1.7
+Bayern Munich,Borussia Monchengladbach,10,4,3,3,0.4,0.3,0.3,1.8,1.5
+Bayern Munich,Borussia Monchengladbach,10,4,0,6,0.4,0.0,0.6,1.8,1.5
+Bayern Munich,Eintracht Frankfurt,10,3,2,5,0.3,0.2,0.5,2.5,1.5
+Bayern Munich,FC Augsburg,10,3,2,5,0.3,0.2,0.5,2.2,1.9
+Bayern Munich,1. FC Heidenheim,6,3,1,2,0.5,0.167,0.333,3.333,2.333
+Bayern Munich,FC Schalke 04,10,0,0,10,0.0,0.0,1.0,1.4,2.4
+Bayern Munich,FC St. Pauli,6,4,0,2,0.667,0.0,0.333,3.333,1.167
+Bayern Munich,FSV Mainz 05,10,2,3,5,0.2,0.3,0.5,2.2,2.5
+Bayern Munich,Hamburger SV,10,1,0,9,0.1,0.0,0.9,1.4,3.1
+Bayern Munich,Hertha Berlin,9,0,0,9,0.0,0.0,1.0,1.889,1.889
+Bayern Munich,Holstein Kiel,2,2,0,0,1.0,0.0,0.0,5.0,2.0
+Bayern Munich,RB Leipzig,10,4,2,4,0.4,0.2,0.4,3.1,1.1
+Bayern Munich,SC Freiburg,10,4,1,5,0.4,0.1,0.5,2.2,1.7
+Bayern Munich,SV Darmstadt 98,7,0,0,7,0.0,0.0,1.0,1.429,2.143
+Bayern Munich,SpVgg Greuther Furth,4,0,0,4,0.0,0.0,1.0,1.75,1.75
+Bayern Munich,Union Berlin,10,3,0,7,0.3,0.0,0.7,1.9,1.5
+Bayern Munich,VfB Stuttgart,10,4,1,5,0.4,0.1,0.5,2.6,1.3
+Bayern Munich,VfL Bochum,10,1,1,8,0.1,0.1,0.8,2.3,2.8
+Bayern Munich,VfL Wolfsburg,10,3,0,7,0.3,0.0,0.7,2.5,2.0
+Bayern Munich,VfL Bochum,10,1,2,7,0.1,0.2,0.7,2.3,2.8
+Bayern Munich,Werder Bremen,10,4,1,5,0.4,0.1,0.5,2.7,0.9
+Borussia Dortmund,Borussia Monchengladbach,10,7,2,1,0.7,0.2,0.1,2.6,1.3
+Borussia Dortmund,Borussia Monchengladbach,10,7,0,3,0.7,0.0,0.3,2.6,1.3
+Borussia Dortmund,Eintracht Frankfurt,9,6,1,2,0.667,0.111,0.222,2.778,1.556
+Borussia Dortmund,FC Augsburg,10,6,2,2,0.6,0.2,0.2,2.0,1.0
+Borussia Dortmund,1. FC Heidenheim,6,4,0,2,0.667,0.0,0.333,2.167,1.167
+Borussia Dortmund,FC Schalke 04,10,5,2,3,0.5,0.2,0.3,2.2,1.3
+Borussia Dortmund,FC St. Pauli,8,6,1,1,0.75,0.125,0.125,2.375,1.125
+Borussia Dortmund,FSV Mainz 05,10,6,2,2,0.6,0.2,0.2,1.9,1.2
+Borussia Dortmund,Hamburger SV,10,6,2,2,0.6,0.2,0.2,2.1,0.9
+Borussia Dortmund,Hertha Berlin,10,8,1,1,0.8,0.1,0.1,2.4,1.2
+Borussia Dortmund,Holstein Kiel,4,3,1,0,0.75,0.25,0.0,3.5,1.0
+Borussia Dortmund,RB Leipzig,10,2,6,2,0.2,0.6,0.2,1.1,2.3
+Borussia Dortmund,SC Freiburg,10,7,2,1,0.7,0.2,0.1,3.1,1.1
+Borussia Dortmund,SV Darmstadt 98,6,4,1,1,0.667,0.167,0.167,3.0,0.667
+Borussia Dortmund,SpVgg Greuther Furth,4,4,0,0,1.0,0.0,0.0,3.75,0.75
+Borussia Dortmund,Union Berlin,10,8,2,0,0.8,0.2,0.0,2.8,0.9
+Borussia Dortmund,VfB Stuttgart,10,3,5,2,0.3,0.5,0.2,1.8,1.8
+Borussia Dortmund,VfL Bochum,10,4,1,5,0.4,0.1,0.5,1.9,1.6
+Borussia Dortmund,VfL Wolfsburg,9,7,1,1,0.778,0.111,0.111,2.667,0.667
+Borussia Dortmund,VfL Bochum,10,4,2,4,0.4,0.2,0.4,1.9,1.6
+Borussia Dortmund,Werder Bremen,10,7,1,2,0.7,0.1,0.2,2.0,0.8
+Borussia Monchengladbach,Eintracht Frankfurt,10,0,6,4,0.0,0.6,0.4,1.3,2.0
+Borussia Monchengladbach,FC Augsburg,10,2,6,2,0.2,0.6,0.2,1.5,1.9
+Borussia Monchengladbach,1. FC Heidenheim,7,2,0,5,0.286,0.0,0.714,2.286,1.143
+Borussia Monchengladbach,FC Schalke 04,10,4,1,5,0.4,0.1,0.5,1.5,0.8
+Borussia Monchengladbach,FC St. Pauli,9,1,4,4,0.111,0.444,0.444,1.444,1.444
+Borussia Monchengladbach,FSV Mainz 05,10,0,4,6,0.0,0.4,0.6,1.1,1.4
+Borussia Monchengladbach,Hamburger SV,10,2,4,4,0.2,0.4,0.4,1.0,1.3
+Borussia Monchengladbach,Hertha Berlin,10,3,4,3,0.3,0.4,0.3,1.1,1.6
+Borussia Monchengladbach,Holstein Kiel,2,0,1,1,0.0,0.5,0.5,2.0,4.0
+Borussia Monchengladbach,RB Leipzig,10,2,5,3,0.2,0.5,0.3,0.7,1.3
+Borussia Monchengladbach,SC Freiburg,10,0,5,5,0.0,0.5,0.5,1.0,2.1
+Borussia Monchengladbach,SV Darmstadt 98,7,2,1,4,0.286,0.143,0.571,1.571,1.286
+Borussia Monchengladbach,SV Elversberg,1,1,0,0,1.0,0.0,0.0,5.0,0.0
+Borussia Monchengladbach,SpVgg Greuther Furth,6,5,1,0,0.833,0.167,0.0,2.167,0.667
+Borussia Monchengladbach,Union Berlin,10,0,6,4,0.0,0.6,0.4,0.7,1.6
+Borussia Monchengladbach,VfB Stuttgart,9,2,6,1,0.222,0.667,0.111,1.889,1.556
+Borussia Monchengladbach,VfL Bochum,8,5,0,3,0.625,0.0,0.375,2.125,1.125
+Borussia Monchengladbach,VfL Wolfsburg,9,4,3,2,0.444,0.333,0.222,2.333,1.333
+Borussia Monchengladbach,VfL Bochum,8,5,1,2,0.625,0.125,0.25,2.125,1.125
+Borussia Monchengladbach,Werder Bremen,10,1,3,6,0.1,0.3,0.6,2.1,2.1
+Borussia Monchengladbach,Eintracht Frankfurt,10,0,6,4,0.0,0.6,0.4,1.3,2.0
+Borussia Monchengladbach,FC Augsburg,10,1,6,3,0.1,0.6,0.3,1.4,2.0
+Borussia Monchengladbach,1. FC Heidenheim,7,3,0,4,0.429,0.0,0.571,2.0,1.429
+Borussia Monchengladbach,FC Schalke 04,10,0,1,9,0.0,0.1,0.9,1.1,1.2
+Borussia Monchengladbach,FC St. Pauli,9,3,4,2,0.333,0.444,0.222,2.0,0.889
+Borussia Monchengladbach,FSV Mainz 05,10,1,4,5,0.1,0.4,0.5,1.1,1.4
+Borussia Monchengladbach,Hamburger SV,10,0,4,6,0.0,0.4,0.6,1.1,1.2
+Borussia Monchengladbach,Hertha Berlin,10,0,4,6,0.0,0.4,0.6,1.0,1.7
+Borussia Monchengladbach,Holstein Kiel,2,1,1,0,0.5,0.5,0.0,3.5,2.5
+Borussia Monchengladbach,RB Leipzig,10,1,5,4,0.1,0.5,0.4,0.4,1.6
+Borussia Monchengladbach,SC Freiburg,10,0,5,5,0.0,0.5,0.5,1.8,1.3
+Borussia Monchengladbach,SV Darmstadt 98,7,0,1,6,0.0,0.143,0.857,1.429,1.429
+Borussia Monchengladbach,SV Elversberg,1,0,0,1,0.0,0.0,1.0,5.0,0.0
+Borussia Monchengladbach,SpVgg Greuther Furth,6,0,1,5,0.0,0.167,0.833,1.667,1.167
+Borussia Monchengladbach,Union Berlin,10,3,6,1,0.3,0.6,0.1,1.1,1.2
+Borussia Monchengladbach,VfB Stuttgart,9,1,6,2,0.111,0.667,0.222,0.889,2.556
+Borussia Monchengladbach,VfL Bochum,8,2,0,6,0.25,0.0,0.75,1.75,1.5
+Borussia Monchengladbach,VfL Wolfsburg,9,0,3,6,0.0,0.333,0.667,1.333,2.333
+Borussia Monchengladbach,VfL Bochum,8,2,1,5,0.25,0.125,0.625,1.75,1.5
+Borussia Monchengladbach,Werder Bremen,10,2,3,5,0.2,0.3,0.5,2.1,2.1
+Eintracht Frankfurt,FC Augsburg,10,4,1,5,0.4,0.1,0.5,1.3,0.8
+Eintracht Frankfurt,1. FC Heidenheim,6,5,0,1,0.833,0.0,0.167,2.167,0.333
+Eintracht Frankfurt,FC Schalke 04,10,6,3,1,0.6,0.3,0.1,1.9,1.1
+Eintracht Frankfurt,FC St. Pauli,9,5,1,3,0.556,0.111,0.333,1.444,0.889
+Eintracht Frankfurt,FSV Mainz 05,10,4,2,4,0.4,0.2,0.4,1.3,1.0
+Eintracht Frankfurt,Hamburger SV,10,5,0,5,0.5,0.0,0.5,1.4,0.5
+Eintracht Frankfurt,Hertha Berlin,10,5,2,3,0.5,0.2,0.3,2.1,1.0
+Eintracht Frankfurt,Holstein Kiel,2,2,0,0,1.0,0.0,0.0,3.5,1.5
+Eintracht Frankfurt,RB Leipzig,10,4,5,1,0.4,0.5,0.1,1.7,1.9
+Eintracht Frankfurt,SC Freiburg,10,4,2,4,0.4,0.2,0.4,2.0,1.6
+Eintracht Frankfurt,SV Darmstadt 98,7,4,2,1,0.571,0.286,0.143,1.571,1.0
+Eintracht Frankfurt,SpVgg Greuther Furth,7,3,0,4,0.429,0.0,0.571,1.429,1.0
+Eintracht Frankfurt,Union Berlin,10,3,4,3,0.3,0.4,0.3,1.3,1.2
+Eintracht Frankfurt,VfB Stuttgart,10,5,3,2,0.5,0.3,0.2,1.8,1.7
+Eintracht Frankfurt,VfL Bochum,10,5,0,5,0.5,0.0,0.5,2.0,1.2
+Eintracht Frankfurt,VfL Wolfsburg,10,2,3,5,0.2,0.3,0.5,1.1,1.4
+Eintracht Frankfurt,VfL Bochum,10,5,2,3,0.5,0.2,0.3,2.0,1.2
+Eintracht Frankfurt,Werder Bremen,10,4,2,4,0.4,0.2,0.4,1.9,1.5
+FC Augsburg,1. FC Heidenheim,7,5,0,2,0.714,0.0,0.286,1.714,1.286
+FC Augsburg,FC Schalke 04,10,3,2,5,0.3,0.2,0.5,1.6,1.1
+FC Augsburg,FC St. Pauli,4,2,1,1,0.5,0.25,0.25,1.75,1.25
+FC Augsburg,FSV Mainz 05,10,2,7,1,0.2,0.7,0.1,1.0,2.1
+FC Augsburg,Hamburger SV,10,4,4,2,0.4,0.4,0.2,1.3,1.1
+FC Augsburg,Hertha Berlin,10,1,7,2,0.1,0.7,0.2,1.1,1.9
+FC Augsburg,Holstein Kiel,3,1,2,0,0.333,0.667,0.0,1.0,2.667
+FC Augsburg,RB Leipzig,10,0,6,4,0.0,0.6,0.4,0.9,2.8
+FC Augsburg,SC Freiburg,10,2,6,2,0.2,0.6,0.2,1.0,2.1
+FC Augsburg,SV Darmstadt 98,6,3,2,1,0.5,0.333,0.167,2.0,1.167
+FC Augsburg,SpVgg Greuther Furth,5,3,0,2,0.6,0.0,0.4,2.0,0.8
+FC Augsburg,Union Berlin,10,4,3,3,0.4,0.3,0.3,1.2,0.8
+FC Augsburg,VfB Stuttgart,10,0,9,1,0.0,0.9,0.1,0.8,2.4
+FC Augsburg,VfL Bochum,9,3,1,5,0.333,0.111,0.556,1.333,1.333
+FC Augsburg,VfL Wolfsburg,10,6,1,3,0.6,0.1,0.3,2.0,1.4
+FC Augsburg,VfL Bochum,9,3,3,3,0.333,0.333,0.333,1.333,1.333
+FC Augsburg,Werder Bremen,10,5,3,2,0.5,0.3,0.2,1.1,1.1
+1. FC Heidenheim,FC Schalke 04,2,1,1,0,0.5,0.5,0.0,0.5,1.5
+1. FC Heidenheim,FC St. Pauli,10,0,7,3,0.0,0.7,0.3,1.2,1.6
+1. FC Heidenheim,FSV Mainz 05,5,1,2,2,0.2,0.4,0.4,1.4,0.6
+1. FC Heidenheim,Hamburger SV,10,2,6,2,0.2,0.6,0.2,1.2,1.3
+1. FC Heidenheim,Hertha Berlin,2,0,1,1,0.0,0.5,0.5,1.5,2.5
+1. FC Heidenheim,Holstein Kiel,10,5,2,3,0.5,0.2,0.3,1.5,1.1
+1. FC Heidenheim,RB Leipzig,10,1,6,3,0.1,0.6,0.3,1.2,1.3
+1. FC Heidenheim,SC Freiburg,7,1,4,2,0.143,0.571,0.286,1.286,1.429
+1. FC Heidenheim,SV Darmstadt 98,10,6,3,1,0.6,0.3,0.1,1.6,1.5
+1. FC Heidenheim,SV Elversberg,4,1,0,3,0.25,0.0,0.75,1.5,1.0
+1. FC Heidenheim,SpVgg Greuther Furth,10,5,2,3,0.5,0.2,0.3,1.0,0.3
+1. FC Heidenheim,Union Berlin,10,2,1,7,0.2,0.1,0.7,1.3,1.3
+1. FC Heidenheim,VfB Stuttgart,10,1,5,4,0.1,0.5,0.4,1.5,1.7
+1. FC Heidenheim,VfL Bochum,10,1,1,8,0.1,0.1,0.8,0.6,1.7
+1. FC Heidenheim,VfL Wolfsburg,8,0,5,3,0.0,0.625,0.375,1.25,1.375
+1. FC Heidenheim,VfL Bochum,10,1,5,4,0.1,0.5,0.4,0.6,1.7
+1. FC Heidenheim,Werder Bremen,10,3,3,4,0.3,0.3,0.4,1.9,1.7
+FC Schalke 04,FC St. Pauli,6,4,2,0,0.667,0.333,0.0,2.167,1.333
+FC Schalke 04,FSV Mainz 05,10,6,1,3,0.6,0.1,0.3,1.2,0.8
+FC Schalke 04,Hamburger SV,10,1,5,4,0.1,0.5,0.4,1.5,2.1
+FC Schalke 04,Hertha Berlin,10,3,5,2,0.3,0.5,0.2,1.6,2.0
+FC Schalke 04,Holstein Kiel,6,2,3,1,0.333,0.5,0.167,1.0,1.0
+FC Schalke 04,RB Leipzig,10,2,7,1,0.2,0.7,0.1,0.9,2.7
+FC Schalke 04,SC Freiburg,10,2,6,2,0.2,0.6,0.2,0.5,1.9
+FC Schalke 04,SV Darmstadt 98,10,4,5,1,0.4,0.5,0.1,1.8,2.1
+FC Schalke 04,SV Elversberg,6,3,2,1,0.5,0.333,0.167,1.667,1.167
+FC Schalke 04,SpVgg Greuther Furth,8,2,2,4,0.25,0.25,0.5,1.625,1.75
+FC Schalke 04,Union Berlin,6,1,1,4,0.167,0.167,0.667,0.833,1.5
+FC Schalke 04,VfB Stuttgart,10,5,1,4,0.5,0.1,0.4,1.5,1.1
+FC Schalke 04,VfL Bochum,5,4,1,0,0.8,0.2,0.0,2.0,0.8
+FC Schalke 04,VfL Wolfsburg,10,1,6,3,0.1,0.6,0.3,0.7,1.9
+FC Schalke 04,VfL Bochum,5,4,0,1,0.8,0.0,0.2,2.0,0.8
+FC Schalke 04,Werder Bremen,10,2,6,2,0.2,0.6,0.2,0.9,1.7
+FC St. Pauli,FSV Mainz 05,5,0,4,1,0.0,0.8,0.2,0.6,2.2
+FC St. Pauli,Hamburger SV,10,4,3,3,0.4,0.3,0.3,1.7,1.3
+FC St. Pauli,Hertha Berlin,7,2,3,2,0.286,0.429,0.286,1.143,1.286
+FC St. Pauli,Holstein Kiel,10,6,3,1,0.6,0.3,0.1,2.1,1.8
+FC St. Pauli,RB Leipzig,8,3,3,2,0.375,0.375,0.25,0.875,1.375
+FC St. Pauli,SC Freiburg,9,3,5,1,0.333,0.556,0.111,1.556,1.667
+FC St. Pauli,SV Darmstadt 98,10,3,5,2,0.3,0.5,0.2,1.3,1.8
+FC St. Pauli,SV Elversberg,3,1,2,0,0.333,0.667,0.0,2.333,2.667
+FC St. Pauli,SpVgg Greuther Furth,10,3,4,3,0.3,0.4,0.3,1.3,1.9
+FC St. Pauli,Union Berlin,10,2,7,1,0.2,0.7,0.1,1.1,1.6
+FC St. Pauli,VfB Stuttgart,10,2,7,1,0.2,0.7,0.1,0.7,1.5
+FC St. Pauli,VfL Bochum,10,3,2,5,0.3,0.2,0.5,1.1,1.3
+FC St. Pauli,VfL Wolfsburg,5,0,1,4,0.0,0.2,0.8,1.0,1.2
+FC St. Pauli,VfL Bochum,10,3,2,5,0.3,0.2,0.5,1.1,1.3
+FC St. Pauli,Werder Bremen,9,1,4,4,0.111,0.444,0.444,0.556,1.111
+FSV Mainz 05,Hamburger SV,10,3,3,4,0.3,0.3,0.4,1.2,1.3
+FSV Mainz 05,Hertha Berlin,10,4,2,4,0.4,0.2,0.4,1.5,1.1
+FSV Mainz 05,Holstein Kiel,3,1,1,1,0.333,0.333,0.333,1.333,1.0
+FSV Mainz 05,RB Leipzig,10,5,3,2,0.5,0.3,0.2,1.2,1.0
+FSV Mainz 05,SC Freiburg,10,0,4,6,0.0,0.4,0.6,0.6,1.3
+FSV Mainz 05,SV Darmstadt 98,7,3,2,2,0.429,0.286,0.286,1.429,0.857
+FSV Mainz 05,SV Elversberg,1,1,0,0,1.0,0.0,0.0,1.0,0.0
+FSV Mainz 05,SpVgg Greuther Furth,5,2,3,0,0.4,0.6,0.0,1.6,1.0
+FSV Mainz 05,Union Berlin,10,1,5,4,0.1,0.5,0.4,1.0,1.7
+FSV Mainz 05,VfB Stuttgart,10,1,5,4,0.1,0.5,0.4,1.2,2.0
+FSV Mainz 05,VfL Bochum,9,6,0,3,0.667,0.0,0.333,2.111,1.222
+FSV Mainz 05,VfL Wolfsburg,10,3,4,3,0.3,0.4,0.3,1.6,2.1
+FSV Mainz 05,VfL Bochum,9,6,2,1,0.667,0.222,0.111,2.111,1.222
+FSV Mainz 05,Werder Bremen,10,3,5,2,0.3,0.5,0.2,0.9,1.2
+Hamburger SV,Hertha Berlin,9,5,3,1,0.556,0.333,0.111,1.556,1.111
+Hamburger SV,Holstein Kiel,9,1,3,5,0.111,0.333,0.556,1.222,1.556
+Hamburger SV,RB Leipzig,8,1,6,1,0.125,0.75,0.125,0.875,2.25
+Hamburger SV,SC Freiburg,10,1,5,4,0.1,0.5,0.4,0.9,1.7
+Hamburger SV,SV Darmstadt 98,10,3,2,5,0.3,0.2,0.5,2.1,1.3
+Hamburger SV,SV Elversberg,4,1,2,1,0.25,0.5,0.25,1.0,1.5
+Hamburger SV,SpVgg Greuther Furth,10,5,1,4,0.5,0.1,0.4,1.7,0.8
+Hamburger SV,Union Berlin,4,1,1,2,0.25,0.25,0.5,1.25,1.5
+Hamburger SV,VfB Stuttgart,9,3,5,1,0.333,0.556,0.111,1.889,2.333
+Hamburger SV,VfL Bochum,6,3,0,3,0.5,0.0,0.5,1.167,0.667
+Hamburger SV,VfL Wolfsburg,10,3,5,2,0.3,0.5,0.2,0.9,1.3
+Hamburger SV,VfL Bochum,6,3,1,2,0.5,0.167,0.333,1.167,0.667
+Hamburger SV,Werder Bremen,10,4,4,2,0.4,0.4,0.2,1.5,1.3
+Hertha Berlin,Holstein Kiel,3,1,0,2,0.333,0.0,0.667,2.0,1.333
+Hertha Berlin,RB Leipzig,10,0,9,1,0.0,0.9,0.1,0.8,3.5
+Hertha Berlin,SC Freiburg,9,2,5,2,0.222,0.556,0.222,1.222,1.778
+Hertha Berlin,SV Darmstadt 98,9,4,2,3,0.444,0.222,0.333,1.667,0.889
+Hertha Berlin,SV Elversberg,7,1,4,2,0.143,0.571,0.286,2.286,1.857
+Hertha Berlin,SpVgg Greuther Furth,7,3,1,3,0.429,0.143,0.429,2.0,1.429
+Hertha Berlin,Union Berlin,10,2,6,2,0.2,0.6,0.2,1.4,1.9
+Hertha Berlin,VfB Stuttgart,10,4,4,2,0.4,0.4,0.2,1.4,1.2
+Hertha Berlin,VfL Bochum,8,3,1,4,0.375,0.125,0.5,1.625,1.25
+Hertha Berlin,VfL Wolfsburg,10,2,5,3,0.2,0.5,0.3,0.8,1.6
+Hertha Berlin,VfL Bochum,8,3,1,4,0.375,0.125,0.5,1.625,1.25
+Hertha Berlin,Werder Bremen,10,1,4,5,0.1,0.4,0.5,1.3,1.8
+Holstein Kiel,RB Leipzig,4,0,3,1,0.0,0.75,0.25,0.5,2.0
+Holstein Kiel,SC Freiburg,3,1,2,0,0.333,0.667,0.0,1.667,2.0
+Holstein Kiel,SV Darmstadt 98,9,2,4,3,0.222,0.444,0.333,1.111,1.667
+Holstein Kiel,SV Elversberg,6,1,2,3,0.167,0.333,0.5,0.833,0.833
+Holstein Kiel,SpVgg Greuther Furth,10,4,3,3,0.4,0.3,0.3,1.6,1.4
+Holstein Kiel,Union Berlin,8,3,4,1,0.375,0.5,0.125,1.25,1.75
+Holstein Kiel,VfB Stuttgart,6,2,3,1,0.333,0.5,0.167,1.333,1.833
+Holstein Kiel,VfL Bochum,10,4,0,6,0.4,0.0,0.6,2.0,1.6
+Holstein Kiel,VfL Wolfsburg,5,2,2,1,0.4,0.4,0.2,0.8,1.2
+Holstein Kiel,VfL Bochum,10,4,2,4,0.4,0.2,0.4,2.0,1.6
+Holstein Kiel,Werder Bremen,4,2,2,0,0.5,0.5,0.0,1.5,2.0
+RB Leipzig,SC Freiburg,9,7,0,2,0.778,0.0,0.222,2.444,0.667
+RB Leipzig,SV Darmstadt 98,8,7,1,0,0.875,0.125,0.0,1.875,0.375
+RB Leipzig,SV Elversberg,2,1,1,0,0.5,0.5,0.0,1.0,0.5
+RB Leipzig,SpVgg Greuther Furth,6,5,0,1,0.833,0.0,0.167,2.833,0.833
+RB Leipzig,Union Berlin,10,3,5,2,0.3,0.5,0.2,1.2,1.2
+RB Leipzig,VfB Stuttgart,10,4,5,1,0.4,0.5,0.1,1.9,1.8
+RB Leipzig,VfL Bochum,10,7,0,3,0.7,0.0,0.3,2.3,0.6
+RB Leipzig,VfL Wolfsburg,10,6,3,1,0.6,0.3,0.1,1.7,1.2
+RB Leipzig,VfL Bochum,10,7,1,2,0.7,0.1,0.2,2.3,0.6
+RB Leipzig,Werder Bremen,9,5,0,4,0.556,0.0,0.444,1.556,0.778
+SC Freiburg,SV Darmstadt 98,5,3,1,1,0.6,0.2,0.2,1.0,0.8
+SC Freiburg,SV Elversberg,1,0,0,1,0.0,0.0,1.0,0.0,0.0
+SC Freiburg,SpVgg Greuther Furth,6,5,0,1,0.833,0.0,0.167,2.333,1.0
+SC Freiburg,Union Berlin,10,1,5,4,0.1,0.5,0.4,0.9,1.4
+SC Freiburg,VfB Stuttgart,10,6,4,0,0.6,0.4,0.0,1.5,1.8
+SC Freiburg,VfL Bochum,9,7,0,2,0.778,0.0,0.222,1.556,0.778
+SC Freiburg,VfL Wolfsburg,10,7,3,0,0.7,0.3,0.0,1.9,1.8
+SC Freiburg,VfL Bochum,9,7,2,0,0.778,0.222,0.0,1.556,0.778
+SC Freiburg,Werder Bremen,10,7,1,2,0.7,0.1,0.2,1.7,0.5
+SV Darmstadt 98,SV Elversberg,6,2,2,2,0.333,0.333,0.333,1.167,1.5
+SV Darmstadt 98,SpVgg Greuther Furth,10,4,3,3,0.4,0.3,0.3,2.0,1.6
+SV Darmstadt 98,Union Berlin,8,3,3,2,0.375,0.375,0.25,2.0,1.75
+SV Darmstadt 98,VfB Stuttgart,7,1,3,3,0.143,0.429,0.429,1.286,1.714
+SV Darmstadt 98,VfL Bochum,10,2,0,8,0.2,0.0,0.8,1.6,1.4
+SV Darmstadt 98,VfL Wolfsburg,6,1,4,1,0.167,0.667,0.167,0.667,1.333
+SV Darmstadt 98,VfL Bochum,10,2,3,5,0.2,0.3,0.5,1.6,1.4
+SV Darmstadt 98,Werder Bremen,9,3,3,3,0.333,0.333,0.333,1.556,1.333
+SV Elversberg,SpVgg Greuther Furth,6,3,0,3,0.5,0.0,0.5,2.167,0.667
+SV Elversberg,VfB Stuttgart,1,0,1,0,0.0,1.0,0.0,0.0,2.0
+SV Elversberg,VfL Bochum,3,0,1,2,0.0,0.333,0.667,0.333,1.333
+SV Elversberg,VfL Wolfsburg,1,0,1,0,0.0,1.0,0.0,0.0,1.0
+SV Elversberg,VfL Bochum,3,0,1,2,0.0,0.333,0.667,0.333,1.333
+SpVgg Greuther Furth,Union Berlin,10,3,3,4,0.3,0.3,0.4,1.0,1.4
+SpVgg Greuther Furth,VfB Stuttgart,9,3,5,1,0.333,0.556,0.111,0.778,2.0
+SpVgg Greuther Furth,VfL Bochum,10,2,1,7,0.2,0.1,0.7,1.7,1.4
+SpVgg Greuther Furth,VfL Wolfsburg,4,0,3,1,0.0,0.75,0.25,0.5,2.0
+SpVgg Greuther Furth,VfL Bochum,10,2,4,4,0.2,0.4,0.4,1.7,1.4
+SpVgg Greuther Furth,Werder Bremen,3,0,1,2,0.0,0.333,0.667,1.0,1.667
+Union Berlin,VfB Stuttgart,10,3,4,3,0.3,0.4,0.3,1.4,1.6
+Union Berlin,VfL Bochum,10,3,0,7,0.3,0.0,0.7,1.5,1.6
+Union Berlin,VfL Wolfsburg,10,5,4,1,0.5,0.4,0.1,1.1,0.9
+Union Berlin,VfL Bochum,10,3,3,4,0.3,0.3,0.4,1.5,1.6
+Union Berlin,Werder Bremen,10,5,4,1,0.5,0.4,0.1,1.4,1.6
+VfB Stuttgart,VfL Bochum,10,7,0,3,0.7,0.0,0.3,2.2,0.5
+VfB Stuttgart,VfL Wolfsburg,10,5,3,2,0.5,0.3,0.2,2.1,1.2
+VfB Stuttgart,VfL Bochum,10,7,1,2,0.7,0.1,0.2,2.2,0.5
+VfB Stuttgart,Werder Bremen,10,4,3,3,0.4,0.3,0.3,1.6,1.2
+VfL Bochum,VfL Wolfsburg,8,0,5,3,0.0,0.625,0.375,1.0,1.875
+VfL Bochum,Werder Bremen,6,0,5,1,0.0,0.833,0.167,0.667,1.667
+VfL Wolfsburg,VfL Bochum,8,5,2,1,0.625,0.25,0.125,2.0,0.875
+VfL Wolfsburg,Werder Bremen,10,4,4,2,0.4,0.4,0.2,1.9,1.8
+VfL Bochum,Werder Bremen,6,0,5,1,0.0,0.833,0.167,0.5,1.833
